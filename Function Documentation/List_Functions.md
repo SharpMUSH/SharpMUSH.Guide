@@ -23,6 +23,8 @@
 | [UNIQUE()]      | [WHILE()]       | [WORDPOS()]     | [WORDS()]       |
 | [WRAPCOLUMNS()] |                 |                 |                 |
 
+  For trees and graphs, see [GRAPH FUNCTIONS]: [GRAPH_REACH()], [GRAPH_PATH()], [GRAPH_FOLD()] and [GRAPH_COMPONENTS()].
+
 ::: seealso
 - [LISTS]
 :::
