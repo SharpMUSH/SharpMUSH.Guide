@@ -1,4 +1,5 @@
 # lflags()
+<!-- since: 0.9.0 -->
 `lflags()`<br>
 `lflags(<object>[/<attribute>])`
 
@@ -21,5 +22,7 @@ NO_COMMAND PUPPET
 ::: seealso
 - [FLAGS()]
 - [LIST()]
+- [ANDLFLAGS()]
+- [ORLFLAGS()]
 :::
 

@@ -1,4 +1,5 @@
 # orlpowers()
+<!-- since: 0.9.0 -->
 `orlpowers(<object>, <list of powers>)`
 
   This function returns 1 if `<object>` has at least one of the powers in a specified list, and 0 if it does not. The list is a space-separated list of power names. A '!' preceding a flag name means "not power".
@@ -13,5 +14,6 @@
 - [ANDLPOWERS()]
 - [@power]
 - [ORFLAGS()]
+- [ORLFLAGS()]
 :::
 

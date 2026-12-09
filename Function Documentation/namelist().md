@@ -1,4 +1,5 @@
 # namelist()
+<!-- since: 0.9.0 -->
 `namelist(<player-list>[, [<object>/]<attribute>])`
 
   namelist() takes a list of players of the form used by the page command and returns a corresponding list of dbrefs. Invalid and ambiguous names return the dbrefs #-1 and #-2, respectively.
@@ -20,5 +21,6 @@ You say, "#1 #7 #56 #-1"
 - [locate()]
 - [NUM()]
 - [PMATCH()]
+- [NAMEGRABALL()]
 :::
 

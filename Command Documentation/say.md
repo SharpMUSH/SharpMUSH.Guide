@@ -1,5 +1,6 @@
 # "
 # say
+<!-- since: 0.9.0 -->
 `say[/noeval] <message>`<br>
 `"<message>`
 
@@ -16,5 +17,7 @@ If `<message>` begins with a double-quote and the chat_strip_quote @config optio
 - [@SPEECHMOD]
 - [@emit]
 - [page]
+- [gs talking]
+- [POSE()]
 :::
 

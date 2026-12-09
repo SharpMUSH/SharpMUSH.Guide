@@ -1,4 +1,5 @@
 # empty
+<!-- since: 0.9.0 -->
 `empty <object>`
 
 The empty command attempts to move all the contents of `<object>` to `<object>`'s location. You must either be holding `<object>` (in which case the command is like getting `<object>`'s `<item>` for each item) or be in the same location as `<object>` (in which case the command is like getting `<object>`'s `<item>` and dropping it).

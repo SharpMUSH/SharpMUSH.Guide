@@ -1,4 +1,5 @@
 # @newpassword
+<!-- since: 0.9.0 -->
 `@newpassword <player>=<password>`<br>
 `@newpassword/generate <player>`
 
@@ -13,5 +14,6 @@ The `<password>` must not contain whitespace, unprintable characters, or '='.
 ::: seealso
 - [@password]
 - [CHECKPASS()]
+- [@account]
 :::
 

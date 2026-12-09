@@ -1,5 +1,6 @@
 # alias()
 # fullalias()
+<!-- since: 0.9.0 -->
 `alias(<object>[, <new alias>])`<br>
 `fullalias(<object>)`
 

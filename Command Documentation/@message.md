@@ -4,13 +4,14 @@
 
 @message is designed for the use of *format messages, such as @pageformat or @chatformat. It is intended for use with @hooking page, @chat, or say/pose/emit, or for coding language systems.
 
-For each of the given `<recipients>`, `<obj>/<attr>` is evaluated (with up to 30 arguments, as if it was ufun()'d), and the object is shown the result via @pemit. If the attribute does not exist, or you do not have permission to evaluate it, they are shown `<defmsg>` instead.
+For each of the given `<recipients>`, `<obj>/<attr>` is evaluated (with up to 30 arguments, as if it was ufun()'d), and the object is shown the result via @pemit. If the attribute does not exist, they are shown `<defmsg>` instead. One you may not read or evaluate is refused: that object hears nothing and you are told why. message() returns `#-1 NO PERMISSION TO GET ATTRIBUTE` or `#-1 PERMISSION DENIED` instead. A refused `<obj>/<attr>` stops before anyone hears it; a recipient's own refused format skips only that recipient.
 
 If `<obj>` is not given, or is given as "#-2", the attribute will be checked on the recipient.
 
 If one of the arguments matches "##", it will be replaced with the dbref of the recipient.
 
 - [@message switches]: evaluation, spoofing, rooms, exclusions and confirmation
+- [@message speech]: sending the message as a say, pose, semipose or emit
 - [@message speech format examples]: speech formats, and a rough @chatformat
 - [@message language system example]: a basic language system
 
@@ -32,6 +33,26 @@ If one of the arguments matches "##", it will be replaced with the dbref of the 
 - /nospoof -- don't show nospoof info, as per @nspemit/@nsremit/@nsoemit
 - /silent -- don't show a confirmation message
 - /noisy -- show a confirmation message; default depends on the silent_pemit @config option
+- /say, /pose, /semipose, /emit -- send the message as that kind of speech. See [@message speech]
+
+## Speech
+
+With /say, /pose, /semipose or /emit, the message is sent as speech. The speaker is the executor, or the enactor with /spoof. As with `say`, the speaker must pass the Speech lock of the place they speak in: their own location, or the executor's with /oemit. LOUD passes the lock. If the lock refuses, nobody hears the message. With /remit each room is checked, and a room that refuses is skipped while the others still hear it. The refusal (the location's Speech failure message) goes to the object running the code, or with /spoof to the enactor, who typed the command.
+
+Each recipient hears it as that kind of speech, not as an @pemit, so @listen, ^-patterns and AUDIBLE objects treat it as they treat `say`, `pose`, `;` and `@emit`.
+
+Give only one of the four.
+
+```sharp
+> &cmd.fsay Globals=$fsay *: @message/say/spoof/remit loc(%#)=[moniker(%#)] says\, "%0", SAYFORMAT, %0
+> @lock/speech here=#FALSE
+> fsay Hello
+```
+
+Output:
+```text
+You may not speak there!
+```
 
 ## Speech format examples
 

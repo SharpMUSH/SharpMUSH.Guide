@@ -1,4 +1,5 @@
 # money()
+<!-- since: 0.9.0 -->
 `money(<integer>)`<br>
 `money(<object>)`
 
@@ -13,5 +14,8 @@
 
 ::: seealso
 - [score]
+- [@cost]
+- [COSTS]
+- [MONEY]
 :::
 

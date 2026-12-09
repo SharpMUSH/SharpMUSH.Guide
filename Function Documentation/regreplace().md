@@ -1,4 +1,5 @@
 # regreplace()
+<!-- since: 0.9.0 -->
 `regreplace(<string>, <regexp>, <replacement>[, <flags>])`
 
   Replaces every part of `<string>` that matches `<regexp>` with `<replacement>`, and returns the result. `<replacement>` may refer to captured groups with `$1`, `$2` and so on, or by name with `${name}`.

@@ -1,5 +1,6 @@
 # nmwho()
 # nwho()
+<!-- since: 0.9.0 -->
 `nwho([<viewer>])`<br>
 `nmwho()`
 

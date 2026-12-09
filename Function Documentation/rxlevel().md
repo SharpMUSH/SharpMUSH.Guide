@@ -35,5 +35,6 @@ Output: `#10` receives both layers, and transmits only `normal`.
 - [@reality]
 - [@rxlevel]
 - [cansee()]
+- [RXDESC()]
 :::
 

@@ -20,5 +20,6 @@ Q-registers (set via setq() and similar functions) are inherited from the @namef
 - [@conformat]
 - [@idescformat]
 - [@invformat]
+- [@desc]
 :::
 

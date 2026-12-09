@@ -2,6 +2,7 @@
 # wizmotd()
 # downmotd()
 # fullmotd()
+<!-- since: 0.9.0 -->
 `motd()`<br>
 `wizmotd()`<br>
 `downmotd()`<br>

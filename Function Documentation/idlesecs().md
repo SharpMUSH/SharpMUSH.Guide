@@ -1,5 +1,6 @@
 # idle()
 # idlesecs()
+<!-- since: 0.9.0 -->
 `idle(<player|descriptor>[, <precision>])`<br>
 `idlesecs([<player|descriptor>[, <precision>]])`
 

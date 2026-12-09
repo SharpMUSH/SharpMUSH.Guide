@@ -13,6 +13,7 @@ For examples, see [@warnings building warning profiles].
 ::: seealso
 - [@wcheck]
 - `[NO_WARN]`
+- [UPTIME()]
 :::
 
 ## Building warning profiles

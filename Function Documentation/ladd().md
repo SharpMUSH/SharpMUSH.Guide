@@ -28,6 +28,7 @@ ladd(), lsub(), lmul(), ldiv(), lavg(), lmax() and lmin() come from RhostMUSH an
 - [FDIV()]
 - [MEAN()]
 - [land()]
+- [STRFUNC()]
 :::
 
 ## Reading the items

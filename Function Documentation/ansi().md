@@ -23,6 +23,7 @@ The second form is TinyMUX's: each `<string>` is marked up with the `<codes>` be
 - [@SOCKSET]
 - [COLORSTYLE]
 - [colors()]
+- [STRIPANSI()]
 :::
 
 ## Legacy color codes

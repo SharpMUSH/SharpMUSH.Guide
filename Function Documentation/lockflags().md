@@ -1,4 +1,5 @@
 # lockflags()
+<!-- since: 0.9.0 -->
 `lockflags(<object>[/<locktype>])`<br>
 `lockflags()`
 
@@ -13,5 +14,8 @@
 - [LOCK()]
 - [LLOCKS()]
 - [LOCKOWNER()]
+- [@lset]
+- [LOCKING]
+- [LOCKS()]
 :::
 

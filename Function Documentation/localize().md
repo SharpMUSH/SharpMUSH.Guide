@@ -1,4 +1,5 @@
 # localize()
+<!-- since: 0.9.0 -->
 `localize(<code>)`
 
   localize() saves the q-registers, evaluates its argument, and restores the registers afterwards. It has the same effect as ulocal(), but doesn't require setting the code into an attribute.

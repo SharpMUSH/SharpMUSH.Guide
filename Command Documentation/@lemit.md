@@ -1,4 +1,5 @@
 # @lemit
+<!-- since: 0.9.0 -->
 `@lemit[/<switch>] <message>`
 
 Emits a message to the outermost container object. For example, if you are carrying a bird, and are inside a vehicle which is in room #10, and you force the bird to @lemit "Cheep", everyone in room #10 will hear "Cheep". This command is the same as "@emit/room".
@@ -11,5 +12,8 @@ The `/spoof` switch causes nospoof notifications to show the enactor's dbref ins
 ::: seealso
 - [@remit]
 - [@nspemit]
+- [@nsprompt]
+- [\]
+- [LEMIT()]
 :::
 

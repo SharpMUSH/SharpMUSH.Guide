@@ -1,5 +1,6 @@
 # lwho()
 # lwhoid()
+<!-- since: 0.9.0 -->
 `lwho([<viewer>[, <status>]])`<br>
 `lwhoid([<viewer>[, <status>]])`
 

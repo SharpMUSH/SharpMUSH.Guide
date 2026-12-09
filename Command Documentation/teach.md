@@ -1,4 +1,5 @@
 # teach
+<!-- since: 0.9.0 -->
 `teach <command>`<br>
 `teach/list <action list>`
 

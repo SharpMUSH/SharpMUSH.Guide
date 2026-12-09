@@ -1,6 +1,7 @@
 # round()
 # ceil()
 # floor()
+<!-- since: 0.9.0 -->
 `round(<number>, <places>[, <pad>])`<br>
 `floor(<number>)`<br>
 `ceil(<number>)`

@@ -1,6 +1,7 @@
 # @wall
 # @rwall
 # @wizwall
+<!-- since: 0.9.0 -->
 `@wall[/emit][/noeval][/pose][/admin|/wizard] <message>`<br>
 `@rwall[/emit][/noeval] <message>`<br>
 `@wizwall[/emit][/noeval] <message>`

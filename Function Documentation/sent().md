@@ -1,4 +1,5 @@
 # sent()
+<!-- since: 0.9.0 -->
 `sent(<player|descriptor>)`
 
   Returns the number of characters sent by a player during this connection as indicated by SESSION.
@@ -8,5 +9,6 @@
 
 ::: seealso
 - [Connection functions]
+- [@adisconnect]
 :::
 

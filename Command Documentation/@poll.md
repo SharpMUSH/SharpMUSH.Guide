@@ -1,4 +1,5 @@
 # @poll
+<!-- since: 0.9.0 -->
 `@poll`<br>
 `@poll <message>`<br>
 `@poll/clear`
@@ -9,5 +10,8 @@ This command manipulate the message at the top of WHO/DOING. By itself, it displ
 ::: seealso
 - [@doing]
 - [who]
+- [DOING()]
+- [FULLMOTD()]
+- [POLL()]
 :::
 

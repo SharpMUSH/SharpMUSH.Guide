@@ -1,4 +1,5 @@
 # @hide
+<!-- since: 0.9.0 -->
 `@hide[/<switch>] <descriptor>`<br>
 `@hide[/<switch>] [<player>]`
 
@@ -15,5 +16,8 @@ The `/on` and `/yes` switches hide connections, while `/off` and `/no` unhide co
 - [LWHO()]
 - [LPORTS()]
 - [PORTS()]
+- [CLOAK()]
+- [cv]
+- [DARK]
 :::
 

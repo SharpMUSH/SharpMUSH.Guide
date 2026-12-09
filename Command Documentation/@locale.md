@@ -1,4 +1,5 @@
 # @locale
+<!-- since: 0.9.0 -->
 `@locale`<br>
 `@locale <tag>`<br>
 `@locale =`

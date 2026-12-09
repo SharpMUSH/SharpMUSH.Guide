@@ -49,5 +49,6 @@ With no switch, shows one account's details. `/list` lists every account, or tho
 - [@newpassword]
 - [register]
 - [accounts]
+- [ACCOUNT()]
 :::
 

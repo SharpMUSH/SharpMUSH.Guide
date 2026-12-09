@@ -1,4 +1,5 @@
 # strreplace()
+<!-- since: 0.9.0 -->
 `strreplace(<string>, <start>, <length>, <text>)`
 
   Returns `<string>` with the `<length>` characters starting at `<start>` replaced by `<text>`. As with most other string functions, the first character is at position 0.
@@ -22,5 +23,7 @@ You say, "abcdefgh"
 - [STRINSERT()]
 - [LDELETE()]
 - [LREPLACE()]
+- [DELETE()]
+- [replace()]
 :::
 

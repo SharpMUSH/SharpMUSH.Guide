@@ -1,4 +1,5 @@
 # clone()
+<!-- since: 0.9.0 -->
 `clone(<object>[, <new name>[, <dbref>[, preserve]]])`
 
   This function clones `<object>`, as per @clone, and returns the dbref number of the clone, or #-1 if the object could not be cloned.

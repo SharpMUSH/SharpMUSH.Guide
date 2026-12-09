@@ -1,5 +1,6 @@
 # host()
 # hostname()
+<!-- since: 0.9.0 -->
 `host(<player|descriptor>)`
 
   Returns the hostname a player is connected from, as shown on the wizard WHO. This may be more reliable that get(`<player>`/lastsite) if the player has multple connections from different locations, and the function is called with a descriptor argument.

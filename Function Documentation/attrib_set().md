@@ -1,4 +1,5 @@
 # attrib_set()
+<!-- since: 0.9.0 -->
 `attrib_set(<object>/<attrib>[, <value>])`
 
   Sets or clears an attribute. With a `<value>`, it sets the attribute, without one, it clears the attribute. This is an easier-to-read replacement for the set(`<object>`, `<attrib>`:`<value>`) notation, and a less destructive replacement for wipe() that won't destroy entire attribute trees in one shot.
@@ -9,7 +10,7 @@
 
   Example:
 ```sharp
-think attrib_set(account(*Ariel, ref)/XP, 12)[get(account(*Ariel, ref)/XP)]
+think attrib_set(account(*Ariel)/XP, 12)[get(account(*Ariel)/XP)]
 12
 ```
 
@@ -19,5 +20,8 @@ think attrib_set(account(*Ariel, ref)/XP, 12)[get(account(*Ariel, ref)/XP)]
 - [@set]
 - [ATTRIB_SET#()]
 - [accounts attributes]
+- [@_]
+- [SETTING-ATTRIBUTES]
+- [WIPE()]
 :::
 

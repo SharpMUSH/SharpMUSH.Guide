@@ -1,5 +1,6 @@
 # xvexits()
 # xexits()
+<!-- since: 0.9.0 -->
 `xexits(<room>, <start>, <count>)`<br>
 `xvexits(<room>, <start>, <count>)`
 

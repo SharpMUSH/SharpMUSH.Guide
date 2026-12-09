@@ -19,5 +19,6 @@ Output: `red` is the first and third element; `Red` matches nothing.
 - [member()]
 - [matchall()]
 - [totpos()]
+- [NUMMEMBER()]
 :::
 

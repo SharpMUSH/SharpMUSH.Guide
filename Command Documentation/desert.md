@@ -1,4 +1,5 @@
 # desert
+<!-- since: 0.9.0 -->
 `desert <object>`<br>
 `desert`
 

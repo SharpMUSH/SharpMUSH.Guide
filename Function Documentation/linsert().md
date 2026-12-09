@@ -1,5 +1,6 @@
 # insert()
 # linsert()
+<!-- since: 0.9.0 -->
 `linsert(<list>, <position>, <new item>[, <delim>[, <osep>]])`
 
   If `<position>` is a positive integer, this inserts `<new item>` BEFORE the item at `<position>` from the left in `<list>`. That means that `<new item>` then becomes the `<position>`th element of `<list>`.

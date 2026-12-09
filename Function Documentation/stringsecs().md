@@ -1,4 +1,5 @@
 # stringsecs()
+<!-- since: 0.9.0 -->
 `stringsecs(<timestring>[, <precision>])`
 
   The stringsecs() function takes a string of the form produced by timestring() or etime() and converts it back into seconds.

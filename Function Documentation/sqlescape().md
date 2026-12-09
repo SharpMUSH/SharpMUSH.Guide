@@ -1,4 +1,5 @@
 # sqlescape()
+<!-- since: 0.9.0 -->
 `sqlescape(<string>)`
 
   This function performs SQL-server-implemented escaping of `<string>`. It's important to escape arbitrary data before passing it to the sql() and mapsql() functions, or @sql command, to prevent SQL injection attacks. Like sql(), it needs the SQL_OK power.

@@ -33,5 +33,8 @@ This will do just the same as the above, except it will also create an exit name
 - [@create]
 - [database]
 - [DIG()]
+- [@destroy]
+- [@lock/zone]
+- [Rooms]
 :::
 

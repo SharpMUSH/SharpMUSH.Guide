@@ -26,5 +26,6 @@ The default HTTP verb handlers (see [http examples]) call formq() on the query s
 ::: seealso
 - [FORMDECODE()]
 - [setq()]
+- [http routing]
 :::
 

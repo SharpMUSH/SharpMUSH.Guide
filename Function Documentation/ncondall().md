@@ -2,6 +2,7 @@
 # condall()
 # ncond()
 # ncondall()
+<!-- since: 0.9.0 -->
 `cond(<cond>, <expr>[, ... , <condN>, <exprN>][, <default>])`<br>
 `condall(<cond>, <expr>[, ... , <condN>, <exprN>][, <default>])`<br>
 `ncond(<cond>, <expr>[, ... , <condN>, <exprN>][, <default>])`<br>

@@ -23,5 +23,7 @@ In the event that your client receives a color that it is unable to display, Sha
 - [COLOR]
 - [XTERM256]
 - [@SOCKSET]
+- [ansi()]
+- [colors()]
 :::
 

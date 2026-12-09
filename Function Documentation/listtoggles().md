@@ -16,5 +16,6 @@ On a game imported from RhostMUSH the list holds every toggle.
 ::: seealso
 - [ltoggles()]
 - [listflags()]
+- [toggles]
 :::
 

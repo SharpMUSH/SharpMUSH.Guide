@@ -1,4 +1,5 @@
 # lpids()
+<!-- since: 0.9.0 -->
 `lpids([<object>[, <queue types>]])`
 
   This function returns a list of queue process ids (pids). Only commands queued by objects with the same owner as `<object>` are listed. If you are a Wizard or Royalty or have the See_Queue power, you can specify "all" for `<object>` to get pids for everyone's queue entries. `<object>` defaults to the caller, or "all" for those privileged callers. Otherwise you must own or control `<object>`.
@@ -14,5 +15,6 @@
 - [@ps]
 - [GETPIDS()]
 - [PIDINFO()]
+- [PID()]
 :::
 

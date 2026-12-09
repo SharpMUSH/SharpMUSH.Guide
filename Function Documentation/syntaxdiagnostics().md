@@ -1,4 +1,5 @@
 # syntaxdiagnostics()
+<!-- since: 0.9.0 -->
 `syntaxdiagnostics(<object>/<attribute>[, function|command])`
 
   Reads stored softcode without evaluating it and returns a JSON array of parser diagnostics. Each
@@ -19,5 +20,7 @@ think syntaxdiagnostics(me/TOTAL,function)
 - [@editor]
 - [GET()]
 - [attribute flags]
+- [parenmatch()]
+- [parenstr()]
 :::
 

@@ -1,5 +1,6 @@
 # @enable
 # @disable
+<!-- since: 0.9.0 -->
 `@enable <option>`<br>
 `@disable <option>`
 

@@ -1,4 +1,5 @@
 # ledit()
+<!-- since: 0.9.0 -->
 `ledit(<list>, <find>, <replace>[, <delimiter>[, <osep>]])`
 
   Replaces each element of `<list>` that matches an element of `<find>` with the element in the same position in `<replace>`. A match is exact, and case matters. An element of `<find>` with no element in that position of `<replace>` is replaced with nothing. Elements that match nothing are left as they are.

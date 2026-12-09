@@ -32,6 +32,8 @@ Others:
 ::: seealso
 - [ADDRLOG()]
 - [CONNRECORD()]
+- [@last]
+- [CONNTOTAL()]
 :::
 
 ## Connection search examples

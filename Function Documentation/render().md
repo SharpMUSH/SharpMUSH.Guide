@@ -1,4 +1,5 @@
 # render()
+<!-- since: 0.9.0 -->
 `render(<string>, <formats>)`
 
   This function renders the given `<string>` into a given format. Most useful when coding bots, or inserting text into an SQL database to display on a website. `<formats>` is a space-separated list of one or more of the following:
@@ -23,5 +24,6 @@ You say, "&lt;Test 1&gt; &amp; <u>Test 2</u>"
 - [@sql]
 - [TAGWRAP()]
 - [json()]
+- [DECOMPOSEWEB()]
 :::
 

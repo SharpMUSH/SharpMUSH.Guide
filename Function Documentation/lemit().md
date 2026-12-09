@@ -1,5 +1,6 @@
 # nslemit()
 # lemit()
+<!-- since: 0.9.0 -->
 `lemit(<message>)`<br>
 `nslemit(<message>)`
 

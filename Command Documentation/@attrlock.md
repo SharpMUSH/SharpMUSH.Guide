@@ -1,5 +1,6 @@
 # @atrlock
 # @attrlock
+<!-- since: 0.9.0 -->
 `@atrlock <object>/<attribute>`<br>
 `@atrlock <object>/<attribute>=[on|off]`
 

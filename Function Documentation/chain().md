@@ -37,5 +37,7 @@ You say, "*HELLO*!"
 - [JITER()]
 - [u()]
 - [@include attribute pipelines]
+- [JSON_GROUP_BY()]
+- [SOME()]
 :::
 

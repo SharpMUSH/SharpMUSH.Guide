@@ -1,4 +1,5 @@
 # @link
+<!-- since: 0.9.0 -->
 `@link[/preserve] <object>=[<dbref> | here | home | variable]`
 
 Links `<object>` to either a room or a thing. If a thing or player is linked, that sets the object's HOME. If a room is linked, that sets the object's drop-to room, which is where objects that are dropped in the room will be sent to.
@@ -18,5 +19,9 @@ LINK_OK objects can also be used as semaphores, and any object can be @parented 
 - [@dig]
 - [DROP-TOS]
 - [HOMES]
+- [@unlink]
+- [LINK()]
+- [LINK_OK]
+- [Linking]
 :::
 

@@ -1,4 +1,5 @@
 # suggest()
+<!-- since: 0.9.0 -->
 `SUGGEST(<category>, <word>[, <seperator>[, <limit>]])`
 
   Returns a list of suggested alternatives to `<word>` from vocabulary words known in the given `<category>`. `<seperator>` defaults to space. `<limit>` controls how many suggestions are returned, and defaults to 20.
@@ -16,5 +17,6 @@ AARDVARK AARDVARKS AARDVARK'S etc...
 
 ::: seealso
 - [@SUGGEST]
+- [STRDISTANCE()]
 :::
 

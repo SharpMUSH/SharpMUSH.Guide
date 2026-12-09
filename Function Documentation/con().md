@@ -1,4 +1,5 @@
 # con()
+<!-- since: 0.9.0 -->
 `con(<object>)`
 
   Returns the dbref of the first object in the `<object>`'s inventory.

@@ -1,5 +1,6 @@
 # chr()
 # ord()
+<!-- since: 0.9.0 -->
 `chr(<number>)`<br>
 `ord(<character>)`
 

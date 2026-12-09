@@ -33,5 +33,6 @@ Output: `1 2 2`
 - [r()]
 - [substitutions]
 - [ulocal()]
+- [stepargs()]
 :::
 

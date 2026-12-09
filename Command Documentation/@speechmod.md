@@ -31,5 +31,7 @@ Test
 - [@emit]
 - [@chatformat]
 - [@pageformat]
+- [\]
+- [say]
 :::
 

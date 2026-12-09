@@ -1,4 +1,5 @@
 # strlen()
+<!-- since: 0.9.0 -->
 `strlen(<string>[, <count controls>])`
 
   Returns terminal display columns, ignoring markup. Wide CJK characters count as two columns and combining marks add no columns. Use [GRAPHEMECOUNT()] to count whole grapheme clusters.
@@ -19,5 +20,6 @@ You say, "2"
 ::: seealso
 - [WORDS()]
 - [STRFIRSTOF()]
+- [STRLENRAW()]
 :::
 

@@ -16,5 +16,6 @@ hastoggle() comes from RhostMUSH.
 ::: seealso
 - [ltoggles()]
 - [hasflag()]
+- [toggles]
 :::
 

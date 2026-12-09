@@ -1,4 +1,5 @@
 # set()
+<!-- since: 0.9.0 -->
 `set(<object>[/<attribute pattern>], <flag>)`<br>
 `set(<object>, <attribute>:<value>)`
 

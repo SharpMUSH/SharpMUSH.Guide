@@ -1,4 +1,5 @@
 # inc()
+<!-- since: 0.9.0 -->
 `inc(<integer>)`<br>
 `inc(<string-ending-in-integer>)`
 

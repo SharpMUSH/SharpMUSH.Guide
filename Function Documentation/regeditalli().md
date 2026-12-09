@@ -2,6 +2,7 @@
 # regeditall()
 # regediti()
 # regeditalli()
+<!-- since: 0.9.0 -->
 `regedit(<string>, <regexp>, <replace>[, ... , <regexpN>, <replaceN>])`<br>
 `regediti(<string>, <regexp>, <replace>[, ... , <regexpN>, <replaceN>])`<br>
 `regeditall(<string>, <regexp>, <replace>[, ... , <regexpN>, <replaceN>])`<br>

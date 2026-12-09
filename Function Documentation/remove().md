@@ -1,4 +1,5 @@
 # remove()
+<!-- since: 0.9.0 -->
 `remove(<list>, <words>[, <delimiter>[, <osep>]])`
 
   This function removes the first occurrence of every word in the list `<words>` from `<list>`, and returns the resulting `<list>`. It is case sensitive.
@@ -18,5 +19,6 @@ a-c
 - [INSERT()]
 - [LDELETE()]
 - [SETDIFF()]
+- [DELEXTRACT()]
 :::
 

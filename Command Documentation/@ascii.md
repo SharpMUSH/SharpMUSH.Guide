@@ -33,5 +33,6 @@ Output: the game says a middle dot is now sent to clients without Unicode as a s
 - [CHARSET]
 - [@SOCKSET]
 - [LAYOUT BORDERS ASCII]
+- [STANDIN()]
 :::
 

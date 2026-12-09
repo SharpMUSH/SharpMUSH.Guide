@@ -1,5 +1,6 @@
 # cat()
 # strcat()
+<!-- since: 0.9.0 -->
 `cat(<string>[, ... , <stringN>])`<br>
 `strcat(<string1>[, ... , <stringN>])`
 

@@ -1,4 +1,5 @@
 # comp()
+<!-- since: 0.9.0 -->
 `comp(<value1>, <value2>[, <type>])`
 
   comp() compares two values. It returns 0 if they are the same, -1 if `<value1>` is less than/precedes alphabetically `<value2>`, and 1 otherwise.
@@ -19,5 +20,6 @@
 ::: seealso
 - [STRMATCH()]
 - [EQ()]
+- [MEMBER()]
 :::
 

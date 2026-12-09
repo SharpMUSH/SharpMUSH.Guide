@@ -18,5 +18,6 @@ You're holding: Red Ball, Pickle, and Piano
 - [@nameformat]
 - [@descformat]
 - [@idescformat]
+- [i]
 :::
 

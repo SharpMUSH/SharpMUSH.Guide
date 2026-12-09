@@ -1,4 +1,5 @@
 # WARN_ON_MISSING
+<!-- since: 0.9.0 -->
 This internal command is run when someone attempts to run a command which starts with a function, for example:
 ```sharp
 &test me=$test: [emit(test)]

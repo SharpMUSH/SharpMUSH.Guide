@@ -1,4 +1,5 @@
 # @stats
+<!-- since: 0.9.0 -->
 `@stats [<player>]`<br>
 `@stats/all`<br>
 `@stats/me`<br>

@@ -2,6 +2,7 @@
 # hasattrp()
 # hasattrval()
 # hasattrpval()
+<!-- since: 0.9.0 -->
 `hasattr(<object>[/<attribute>][, <attribute>])`<br>
 `hasattrp(<object>[/<attribute>][, <attribute>])`<br>
 `hasattrval(<object>[/<attribute>][, <attribute>])`<br>

@@ -1,5 +1,6 @@
 # version()
 # numversion()
+<!-- since: 0.9.0 -->
 `version()`<br>
 `numversion()`
 

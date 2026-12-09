@@ -1,5 +1,6 @@
 # lstats()
 # stats()
+<!-- since: 0.9.0 -->
 `lstats([<player>])`
 
   This function returns the breakdown of objects in the database, in a format similar to "@stats". If `<player>` is "all" (the default), a breakdown is done for the entire database. Otherwise, the breakdown is returned for that particular player.

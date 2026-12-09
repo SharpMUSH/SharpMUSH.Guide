@@ -1,4 +1,5 @@
 # member()
+<!-- since: 0.9.0 -->
 `member(<list>, <word>[, <delimiter>])`
 
   member() returns the position where `<word>` first occurs in `<list>`. If `<word>` is not present in `<list>`, it returns 0. Elements of `<list>` are `<delimiter>`-separated, or space-separated if no `<delimiter>` is given.
@@ -11,5 +12,7 @@
 - [GRAB()]
 - [COMP()]
 - [STRMATCH()]
+- [NUMMEMBER()]
+- [totmember()]
 :::
 

@@ -1,4 +1,5 @@
 # pidinfo()
+<!-- since: 0.9.0 -->
 `pidinfo(<pid>[, <list of fields>[, <output separator>]])`
 
   This function returns information about a process id if the player has permission to see the process. The `<list of fields>` is a space-separated list that may contain the following elements:
@@ -23,5 +24,6 @@ think pidinfo(lpids(me,semaphore),queue object command,|)
 - [@ps]
 - [LPIDS()]
 - [GETPIDS()]
+- [PID()]
 :::
 

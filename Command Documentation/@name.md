@@ -1,4 +1,5 @@
 # @name
+<!-- since: 0.9.0 -->
 `@name <object>=<new name>`<br>
 `@name <player|exit>=<new name>[;<alias1>[;<aliasN>]]`
 
@@ -28,6 +29,7 @@ Name set.
 - [@ONAME]
 - [NAME()]
 - [FULLNAME()]
+- [@aname]
 :::
 
 Config options: player_name_spaces, player_name_len, only_ascii_in_names

@@ -15,6 +15,7 @@ You must control `<object>`, or cache() returns #-1 NO PERMISSION TO SET ATTRIBU
 - [mtime()]
 - [lsearch()]
 - [sql()]
+- [MSECS()]
 :::
 
 ## Cache windows

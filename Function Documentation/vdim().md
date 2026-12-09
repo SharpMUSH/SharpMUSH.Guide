@@ -1,4 +1,5 @@
 # vdim()
+<!-- since: 0.9.0 -->
 `vdim(<vector>[, <delimiter>])`
 
   Returns the dimensionality of a vector.

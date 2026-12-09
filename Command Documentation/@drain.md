@@ -1,4 +1,5 @@
 # @drain
+<!-- since: 0.9.0 -->
 `@drain[/any][/all] <object>[/<attribute>][=<number>]`
 
 This command discards commands waiting on a semaphore without executing them. (For non-semaphore queues, use @halt or @halt/pid.)
@@ -17,5 +18,6 @@ You may not specify both the `/any` switch and a specific attribute. Similarly, 
 - [@wait]
 - [@notify]
 - [@halt]
+- [@ps]
 :::
 

@@ -1,6 +1,7 @@
 # @emit
 # emit
 # \
+<!-- since: 0.9.0 -->
 `@emit[/<switch>] <message>`<br>
 `emit[/<switch>] <message>`<br>
 `\<message>`

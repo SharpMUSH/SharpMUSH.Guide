@@ -1,4 +1,5 @@
 # cmds()
+<!-- since: 0.9.0 -->
 `cmds(<player|descriptor>)`
 
   Returns the number of commands issued by a player during this connection as indicated by WHO.
@@ -8,5 +9,7 @@
 
 ::: seealso
 - [Connection functions]
+- [@adisconnect]
+- [TOTCMDS()]
 :::
 

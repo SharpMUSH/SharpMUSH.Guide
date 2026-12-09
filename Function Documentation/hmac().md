@@ -1,4 +1,5 @@
 # hmac()
+<!-- since: 0.9.0 -->
 `HMAC(<digest>, <key>, <text>[, <encoding>])`<br>
 `HMAC(<text>, <key>[, <digest>])`
 
@@ -17,5 +18,6 @@ lZj9lZYz8qZKfX6YWWZ3SqbzNLyALlszAXcuyO1u7Vo=
 
 ::: seealso
 - [DIGEST()]
+- [Hash]
 :::
 

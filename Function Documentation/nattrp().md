@@ -4,6 +4,7 @@
 # attrpcnt()
 # regnattr()
 # regnattrp()
+<!-- since: 0.9.0 -->
 `nattr(<object>[/<attribute pattern>])`<br>
 `nattrp(<object>[/<attribute pattern>])`<br>
 `regnattr(<object>[/<regexp>])`<br>

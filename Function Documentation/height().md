@@ -2,6 +2,7 @@
 # height()
 # SCREENWIDTH
 # SCREENHEIGHT
+<!-- since: 0.9.0 -->
 `width(<player|descriptor>[, <default>])`<br>
 `height(<player|descriptor>[, <default>])`
 

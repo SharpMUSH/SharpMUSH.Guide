@@ -1,5 +1,6 @@
 # trunc()
 # val()
+<!-- since: 0.9.0 -->
 `trunc(<string>)`
 
   This function truncates floating point numbers to integers. It can also be used to return the leading numeric prefix of a string. If `<string>` does not start with a number, 0 is returned.

@@ -1,4 +1,5 @@
 # scan()
+<!-- since: 0.9.0 -->
 `scan(<looker>, <command>[, <switches>])`<br>
 `scan(<command>)`
 

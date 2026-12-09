@@ -17,5 +17,6 @@ MONITOR
 - [hastoggle()]
 - [listtoggles()]
 - [lflags()]
+- [toggles]
 :::
 

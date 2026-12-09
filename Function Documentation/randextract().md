@@ -1,4 +1,5 @@
 # randextract()
+<!-- since: 0.9.0 -->
 `randextract(<list>[, <count>[, <delim>[, <type>[, <osep>]]]])`
 
   Returns up to `<count>` random elements from the `<delim>`-separated `<list>`. The following `<type>`s are available:<br>
@@ -24,5 +25,6 @@ You say, "this test is this is is"
 ::: seealso
 - [RAND()]
 - [RANDWORD()]
+- [PICKRAND()]
 :::
 

@@ -16,5 +16,6 @@ When someone tries to page `<player>` and cannot, either because `<player>` is s
 - [LOCKING]
 - [@away]
 - [@idle]
+- [@lock/interact]
 :::
 

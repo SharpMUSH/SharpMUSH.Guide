@@ -1,4 +1,5 @@
 # give
+<!-- since: 0.9.0 -->
 `give <recipient>=<object>`
 
 SharpMUSH has no money: `give <recipient>=<number>` only answers "Money transfer will not be implemented.", and the `/silent` switch has no effect.
@@ -17,5 +18,6 @@ This command gives an `<object>` from your inventory to `<recipient>`. The recip
 - [@give]
 - [buy]
 - [@asuccess]
+- [@agive]
 :::
 

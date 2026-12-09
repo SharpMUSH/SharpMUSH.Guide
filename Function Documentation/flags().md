@@ -1,4 +1,5 @@
 # flags()
+<!-- since: 0.9.0 -->
 `flags()`<br>
 `flags([<object>[/<attribute>]])`
 
@@ -23,5 +24,8 @@ Tnp
 ::: seealso
 - [LFLAGS()]
 - [LIST()]
+- [ANDLFLAGS()]
+- [flags]
+- [ORLFLAGS()]
 :::
 

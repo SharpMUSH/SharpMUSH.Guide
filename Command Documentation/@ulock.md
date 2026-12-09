@@ -1,5 +1,6 @@
 # @ulock
 # @uunlock
+<!-- since: 0.9.0 -->
 `@ulock <object>[=<key>]`<br>
 `@uunlock <object>`
 

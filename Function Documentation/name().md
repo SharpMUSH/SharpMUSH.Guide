@@ -1,4 +1,5 @@
 # name()
+<!-- since: 0.9.0 -->
 `name(<object>[, <new name>])`
 
   name() returns the name of object `<object>`. For exits, name() returns only the displayed name of the exit.
@@ -12,5 +13,9 @@
 - [INAME()]
 - [ALIAS()]
 - [MONIKER()]
+- [@aname]
+- [@name]
+- [CNAME()]
+- [NAMELIST()]
 :::
 

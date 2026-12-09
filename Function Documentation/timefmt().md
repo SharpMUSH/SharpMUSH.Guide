@@ -17,6 +17,8 @@ Monday, the 17th day of July.
 - [CONVSECS()]
 - [etimefmt()]
 - [timezones]
+- [CONVUTCSECS()]
+- [time()]
 :::
 
 ## Date escape codes

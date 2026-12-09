@@ -1,5 +1,6 @@
 # v()
 # v-function
+<!-- since: 0.9.0 -->
 `v(<variable>)`<br>
 `v(<integer>)`<br>
 `v(<attribute>)`

@@ -1,5 +1,6 @@
 # nvplayers()
 # nplayers()
+<!-- since: 0.9.0 -->
 `nplayers(<object>)`<br>
 `nvplayers(<object>)`
 

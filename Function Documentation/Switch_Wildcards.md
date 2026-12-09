@@ -16,5 +16,6 @@
 
 ::: seealso
 - [WILDCARDS]
+- [@switch]
 :::
 

@@ -1,4 +1,5 @@
 # not()
+<!-- since: 0.9.0 -->
 `not(<boolean>)`
 
   not() returns 1 if `<boolean>` is false, and 0 if it's true.

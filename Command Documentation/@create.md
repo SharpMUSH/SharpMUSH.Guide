@@ -1,4 +1,5 @@
 # @create
+<!-- since: 0.9.0 -->
 `@create <name>[=<cost>[,<dbref>]]`
 
 This command creates a new thing called `<name>`. SharpMUSH has no money, so creating an object costs nothing and `<cost>` is accepted and ignored.
@@ -19,5 +20,7 @@ Wizards and objects with the PICK_DBREFS power can also specify the `<dbref>` of
 - [@dig]
 - [@open]
 - [@pcreate]
+- [@aclone]
+- [@destroy]
 :::
 

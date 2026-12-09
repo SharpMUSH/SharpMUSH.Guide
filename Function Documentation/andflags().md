@@ -1,5 +1,6 @@
 # andflags()
 # andlflags()
+<!-- since: 0.9.0 -->
 `andflags(<object>, <string of flag letters>)`<br>
 `andlflags(<object>, <list of flag names>)`
 

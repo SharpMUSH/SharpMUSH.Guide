@@ -1,4 +1,5 @@
 # fraction()
+<!-- since: 0.9.0 -->
 `fraction(<number>[, <whole>])`
 
   This function returns a fraction representing the floating-point `<number>`, reduced to its

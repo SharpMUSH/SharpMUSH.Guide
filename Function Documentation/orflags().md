@@ -1,5 +1,6 @@
 # orflags()
 # orlflags()
+<!-- since: 0.9.0 -->
 `orflags(<object>, <string of flag characters>)`<br>
 `orlflags(<object>, <list of flag names>)`
 

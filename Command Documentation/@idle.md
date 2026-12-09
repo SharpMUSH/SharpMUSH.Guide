@@ -14,5 +14,6 @@ Players paging me will only see the "I'm idle" message if I've been idle for ove
 ::: seealso
 - [@away]
 - [@haven]
+- [IDLE]
 :::
 

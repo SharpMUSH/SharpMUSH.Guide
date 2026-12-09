@@ -1,5 +1,6 @@
 # or()
 # cor()
+<!-- since: 0.9.0 -->
 `or(<boolean1>[, <boolean2>, ... , <booleanN>])`<br>
 `cor(<boolean1>[, <boolean2>, ... , <booleanN>])`
 
@@ -17,5 +18,6 @@
 - [FIRSTOF()]
 - [ALLOF()]
 - [LMATH()]
+- [ANDBOOL()]
 :::
 

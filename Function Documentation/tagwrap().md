@@ -33,5 +33,6 @@ Without Send_OOB, *<name>* must be one of PennMUSH's allowed tags (A, B, I, U, F
 - [TAG()]
 - [ENDTAG()]
 - [HTML()]
+- [RENDER()]
 :::
 

@@ -1,4 +1,5 @@
 # @lset
+<!-- since: 0.9.0 -->
 `@lset <object>/<lock type>=[!]<flag>`
 
 This commands sets or clears flags on locks.<br>
@@ -16,5 +17,7 @@ Valid flags include:
 - [LOCKFLAGS()]
 - [LLOCKFLAGS()]
 - [LSET()]
+- [ELOCK()]
+- [Lock Types]
 :::
 

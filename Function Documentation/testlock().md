@@ -1,4 +1,5 @@
 # testlock()
+<!-- since: 0.9.0 -->
 `testlock(<key>, <victim>)`
 
   testlock() returns 1 if the `<victim>` would pass the lock defined in `<key>` as run by the caller, and 0 if it would fail.
@@ -24,5 +25,6 @@ think testlock(\\+FOO:BAR,*Walker)
 - [ELOCK()]
 - [LOCKFILTER()]
 - [locktypes]
+- [LOCKENCODE()]
 :::
 

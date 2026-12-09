@@ -1,4 +1,5 @@
 # version
+<!-- since: 0.9.0 -->
 `version`
 
 Reports the game's name, its address if one is published, and the server version (the same lines [@version] prints). It works from the login screen, before you have connected.

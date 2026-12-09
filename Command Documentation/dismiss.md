@@ -1,4 +1,5 @@
 # dismiss
+<!-- since: 0.9.0 -->
 `dismiss <object>`<br>
 `dismiss`
 

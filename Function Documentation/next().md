@@ -1,4 +1,5 @@
 # next()
+<!-- since: 0.9.0 -->
 `next(<object>)`
 
   If `<object>` is an exit, then next() will return the next exit in `<object>`'s source room. If `<object>` is a thing or a player, then next() will return the next object in the contents list of `<object>`'s location. Otherwise, it returns a #-1. #-1 is also used to denote that there are no more exits or objects after `<object>`.

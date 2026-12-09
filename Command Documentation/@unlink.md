@@ -1,4 +1,5 @@
 # @unlink
+<!-- since: 0.9.0 -->
 `@unlink <exit>`<br>
 `@unlink <room>`
 

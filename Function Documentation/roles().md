@@ -1,4 +1,5 @@
 # roles()
+<!-- since: 0.9.0 -->
 `roles(<object>[, <category>])`
 
   Returns the short names of the roles `<object>` holds, its own and its account's, highest priority first, with `everyone` last. With `<category>`, only the roles in that category.
@@ -18,5 +19,7 @@ moderator
 - [HASROLE()]
 - [PERMISSION()]
 - [@role]
+- [BITTYPE()]
+- [roles]
 :::
 

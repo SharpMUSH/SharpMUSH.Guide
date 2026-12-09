@@ -1,5 +1,6 @@
 # mtime()
 # msecs()
+<!-- since: 0.9.0 -->
 `mtime(<object>[, <utc?>])`<br>
 `mtime(<object>/<attribute>[, <utc?>])`<br>
 `msecs(<object>[, <precision>])`<br>

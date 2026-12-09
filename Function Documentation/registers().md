@@ -1,4 +1,5 @@
 # registers()
+<!-- since: 0.9.0 -->
 `registers([<pattern>[, <types>[, <osep>]]])`
 
   The registers() function returns a list of the names of all existing registers of the specified `<types>`. `<types>` is a space-separated list containing zero or more of:
@@ -22,5 +23,6 @@
 - [V()]
 - [STEXT()]
 - [ilev()]
+- [registers]
 :::
 

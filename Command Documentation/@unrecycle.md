@@ -1,5 +1,6 @@
 # @undestroy
 # @unrecycle
+<!-- since: 0.9.0 -->
 `@undestroy <object>`
 
 When an object has been marked for destruction using @destroy, this command spares it from destruction, removing the GOING and GOING_TWICE flags. You must control `<object>`. `<object>`'s @startup is triggered when it is spared.

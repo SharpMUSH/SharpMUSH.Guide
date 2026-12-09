@@ -49,5 +49,6 @@ ab  cd|e
 - [ALIGN()]
 - [TABLE()]
 - [WRAP()]
+- [WRAPCOLUMNS()]
 :::
 

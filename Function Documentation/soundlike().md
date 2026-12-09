@@ -1,5 +1,6 @@
 # soundlike()
 # soundslike()
+<!-- since: 0.9.0 -->
 `soundslike(<word>, <word>[, <hash type>])`<br>
 `soundlike(<word>, <word>[, <hash type>])`
 

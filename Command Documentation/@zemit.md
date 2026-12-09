@@ -1,4 +1,5 @@
 # @zemit
+<!-- since: 0.9.0 -->
 `@zemit[/silent|/noisy] <zone>=<message>`
 
 Emits a message to all rooms in `<zone>`. You must have control `<zone>` in order to use this command.
@@ -12,5 +13,6 @@ The `/silent` switch suppresses the confirmation message, and `/noisy` causes it
 - [ZONE()]
 - [ZWHO()]
 - [zones]
+- [NSZEMIT()]
 :::
 

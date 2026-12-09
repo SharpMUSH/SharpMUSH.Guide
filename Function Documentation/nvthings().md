@@ -2,6 +2,7 @@
 # nthings()
 # nobjects()
 # nvobjects()
+<!-- since: 0.9.0 -->
 `nthings(<object>)`<br>
 `nvthings(<object>)`
 

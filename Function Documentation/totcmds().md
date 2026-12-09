@@ -15,5 +15,6 @@ totcmds() comes from RhostMUSH.
 
 ::: seealso
 - [cmds()]
+- [CONNTOTAL()]
 :::
 

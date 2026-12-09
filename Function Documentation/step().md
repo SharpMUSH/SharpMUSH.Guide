@@ -1,4 +1,5 @@
 # step()
+<!-- since: 0.9.0 -->
 `step([<obj>/]<attr>, <list>, <step>[, <delim>[, <osep>]])`
 
   This function is similar to map(), except you can pass up to 30 elements of the list at a time, in %0-%9 and %`<10>`-%`<29>` (or r(10,args)-r(29,args)). `<step>` must be between 1 and 30. A step of 1 calls the attribute once per element with %1 unset. If the elements of the list can't be split up evenly, the last evaluation will run with some of the registers unset; the %+ substitution or the registers() function can be used to see which/how many are set.
@@ -25,5 +26,7 @@ d - e -
 - [fold()]
 - [anonymous attributes]
 - [REGISTERS()]
+- [MIX()]
+- [while()]
 :::
 

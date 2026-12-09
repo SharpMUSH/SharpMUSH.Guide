@@ -14,5 +14,6 @@ If a container has both a @nameaccent and a @nameformat, the @nameformat is used
 - [ACCNAME()]
 - [STRIPACCENTS()]
 - [INAME()]
+- [@moniker]
 :::
 

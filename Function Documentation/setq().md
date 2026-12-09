@@ -18,6 +18,8 @@ With exactly three arguments, the third is a label: another name for the registe
 - [ulocal()]
 - [REGISTERS()]
 - [nameq()]
+- [SETQMATCH()]
+- [UNSETQ()]
 :::
 
 ## Reading registers

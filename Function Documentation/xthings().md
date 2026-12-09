@@ -2,6 +2,7 @@
 # xthings()
 # xobjects()
 # xvobjects()
+<!-- since: 0.9.0 -->
 `xthings(<object>, <start>, <count>)`<br>
 `xvthings(<object>, <start>, <count>)`
 

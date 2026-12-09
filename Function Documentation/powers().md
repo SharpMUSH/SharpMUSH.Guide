@@ -1,4 +1,5 @@
 # powers()
+<!-- since: 0.9.0 -->
 `powers()`<br>
 `powers(<object>)`<br>
 `powers(<object>, <power>)`

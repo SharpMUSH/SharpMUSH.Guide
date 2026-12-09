@@ -28,5 +28,6 @@ The same, reading the arguments by name:
 - [@invformat]
 - [@idescformat]
 - [INAME()]
+- [@moniker]
 :::
 

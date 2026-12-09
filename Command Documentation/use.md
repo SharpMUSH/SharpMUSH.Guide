@@ -1,4 +1,5 @@
 # use
+<!-- since: 0.9.0 -->
 `use <object>`
 
 This command attempts to "use" `<object>`. If you do not pass `<object>`'s @lock/use, the UFAIL/OUFAIL/AUFAIL attributes are triggered.

@@ -1,4 +1,5 @@
 # @restart
+<!-- since: 0.9.0 -->
 `@restart <object>`<br>
 `@restart/all`
 
@@ -9,5 +10,6 @@ This command halts `<object>` (as described in @halt), and then triggers the STA
 - [@halt]
 - [@startup]
 - [@shutdown]
+- [HALTED]
 :::
 
