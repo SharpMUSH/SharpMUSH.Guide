@@ -25,6 +25,7 @@ These '@' command set other standard attributes on objects that don't follow the
 ::: seealso
 - [attributes]
 - [NON-STANDARD ATTRIBUTES]
+- [action lists]
 :::
 
 

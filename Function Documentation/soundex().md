@@ -14,6 +14,7 @@ For details of how the algorithm works, see [soundex algorithm].
 
 ::: seealso
 - [SOUNDLIKE()]
+- [SOUNDSLIKE()]
 :::
 
 ## Soundex algorithm

@@ -1,4 +1,5 @@
 # ljust()
+<!-- since: 0.9.0 -->
 `ljust(<string>, <length>[, <fill>[, <truncate?>]])`
 
   This function returns `<string>`, padded with the string `<fill>` until it's `<length>` characters long. `<fill>` can be more than one character in length, and defaults to a single space.
@@ -28,5 +29,6 @@ You say, "foo   "
 - [CENTER()]
 - [RJUST()]
 - [LEFT()]
+- [LPAD()]
 :::
 

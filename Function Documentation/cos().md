@@ -1,4 +1,5 @@
 # cos()
+<!-- since: 0.9.0 -->
 `cos(<angle>[, <angle type>])`
 
   Returns the cosine of `<angle>`. Angle must be in the given angle type, or radians by default.
@@ -22,5 +23,8 @@ You say, "0"
 - [CTU()]
 - [SIN()]
 - [TAN()]
+- [Angles]
+- [ATAN2()]
+- [COSH()]
 :::
 

@@ -1,5 +1,6 @@
 # nvexits()
 # nexits()
+<!-- since: 0.9.0 -->
 `nexits(<room>)`<br>
 `nvexits(<room>)`
 

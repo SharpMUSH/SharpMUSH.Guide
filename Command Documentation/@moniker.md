@@ -1,4 +1,5 @@
 # @moniker
+<!-- since: 0.9.0 -->
 `@moniker <object>[=<moniker>]`
 
 This command sets or clears the "moniker" for `<object>`. A moniker is an ansi template, to show the object's name in color. Exactly where this color is displayed depends on the "monikers" @config option; see [monikers] for more information.
@@ -23,5 +24,7 @@ Show the first letter in orange, and the rest with no color
 - [ansi()]
 - [@nameformat]
 - [@nameaccent]
+- [CNAME()]
+- [MONIKER]
 :::
 

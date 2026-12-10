@@ -1,4 +1,5 @@
 # secs()
+<!-- since: 0.9.0 -->
 `secs([<precision>])`<br>
 `secs(<zone>[, <digits>])`
 
@@ -18,5 +19,7 @@ think secs(utc, 3)
 ::: seealso
 - [CONVSECS()]
 - [time()]
+- [CSECS()]
+- [MSECS()]
 :::
 

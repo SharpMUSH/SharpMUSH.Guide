@@ -10,5 +10,8 @@ The COST attribute can be set, but SharpMUSH has no money: "give" with a number 
 - [@payment]
 - [MONEY()]
 - [buy]
+- [@obuy]
+- [@opayment]
+- [@pricelist]
 :::
 

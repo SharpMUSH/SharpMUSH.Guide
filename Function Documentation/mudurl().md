@@ -1,5 +1,6 @@
 # mudname()
 # mudurl()
+<!-- since: 0.9.0 -->
 `mudname()`<br>
 `mudurl()`
 

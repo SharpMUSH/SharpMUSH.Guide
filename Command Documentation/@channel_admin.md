@@ -46,5 +46,6 @@ Channel locks are managed by the separate `@clock` command, not by a `@channel` 
 - [@channel joining]
 - [@CHANNEL ADMIN]
 - [@CHANNEL CLOCK]
+- [@channel/buffer]
 :::
 

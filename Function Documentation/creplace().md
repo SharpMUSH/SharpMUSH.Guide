@@ -37,5 +37,6 @@ Output: each line shows one type, and the last the list form.
 - [replace()]
 - [mid()]
 - [numpos()]
+- [totpos()]
 :::
 

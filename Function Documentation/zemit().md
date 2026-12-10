@@ -1,5 +1,6 @@
 # zemit()
 # nszemit()
+<!-- since: 0.9.0 -->
 `zemit(<zone>, <message>)`<br>
 `nszemit(<zone>, <message>)`
 

@@ -2,6 +2,7 @@
 # xwhoid()
 # xmwho()
 # xmwhoid()
+<!-- since: 0.9.0 -->
 `xwho([<looker>, ]<start>, <count>)`<br>
 `xmwho(<start>, <count>)`<br>
 `xwhoid([<looker>, ]<start>, <count>)`<br>

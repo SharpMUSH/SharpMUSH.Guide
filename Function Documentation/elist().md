@@ -1,5 +1,6 @@
 # itemize()
 # elist()
+<!-- since: 0.9.0 -->
 `itemize(<list>[, <delim>[, <conjunction>[, <punctuation>]]])`<br>
 `elist(<list>[, <conjunction>[, <delim>[, <osep>[, <punctuation>]]]])`
 

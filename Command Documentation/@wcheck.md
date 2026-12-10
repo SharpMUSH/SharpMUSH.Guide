@@ -1,4 +1,5 @@
 # @wcheck
+<!-- since: 0.9.0 -->
 `@wcheck <object>`<br>
 `@wcheck/all`<br>
 `@wcheck/me`

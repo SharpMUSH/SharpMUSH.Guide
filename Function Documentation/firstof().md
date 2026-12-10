@@ -1,4 +1,5 @@
 # firstof()
+<!-- since: 0.9.0 -->
 `firstof([<expr>, ... , <exprN>][, <default>])`
 
   Returns the first evaluated `<expr>` that is true. If no `<expr>` arguments are true, `<default>` is returned.
@@ -28,5 +29,6 @@ You say, "2"
 - [boolean values]
 - [STRFIRSTOF()]
 - [FILTER()]
+- [FIRST()]
 :::
 

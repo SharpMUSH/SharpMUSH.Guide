@@ -1,4 +1,5 @@
 # rand()
+<!-- since: 0.9.0 -->
 `rand()`<br>
 `rand(<num>)`<br>
 `rand(<min>, <max>)`
@@ -17,5 +18,8 @@
 
 ::: seealso
 - [RANDWORD()]
+- [LRAND()]
+- [PICKRAND()]
+- [RANDEXTRACT()]
 :::
 

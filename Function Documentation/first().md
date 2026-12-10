@@ -1,4 +1,5 @@
 # first()
+<!-- since: 0.9.0 -->
 `first(<list>[, <delimiter>])`
 
   Returns the first element of a list.
@@ -10,5 +11,7 @@
 - [LAST()]
 - [FIRSTOF()]
 - [STRFIRSTOF()]
+- [BUTLAST()]
+- [STRALLOF()]
 :::
 

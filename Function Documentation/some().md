@@ -1,6 +1,7 @@
 # e()
 # every()
 # some()
+<!-- since: 0.9.0 -->
 `every([<object>/]<attribute>, <list>[, <delimiter>[, <register>]])`<br>
 `some([<object>/]<attribute>, <list>[, <delimiter>[, <register>]])`
 

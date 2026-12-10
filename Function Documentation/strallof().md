@@ -1,5 +1,6 @@
 # strfirstof()
 # strallof()
+<!-- since: 0.9.0 -->
 `strfirstof(<expr>[, ... , <exprN>], <default>)`<br>
 `strallof(<expr>[, ... , <exprN>], <osep>)`<br>
 `strfirstof(<expr>)`<br>

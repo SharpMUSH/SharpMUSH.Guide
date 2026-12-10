@@ -1,4 +1,5 @@
 # quota()
+<!-- since: 0.9.0 -->
 `quota(<player>)`
 
   Returns the player's quota, the maximum number of objects they can create if quotas are in effect. Returns 99999 for players with the No_Quota @power, so it's safe to use in numerical comparisons.
@@ -11,5 +12,6 @@
 - [@quota administrative quota changes]
 - [QUOTAS]
 - [@power]
+- [HASQUOTA()]
 :::
 

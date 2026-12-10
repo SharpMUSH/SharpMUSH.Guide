@@ -14,5 +14,6 @@ For an explanation of infilter patterns, see the help for "@filter".
 - [@inprefix]
 - [AUDIBLE]
 - [listening]
+- [@lock/infilter]
 :::
 

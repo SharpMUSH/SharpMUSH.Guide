@@ -1,4 +1,5 @@
 # @logwipe
+<!-- since: 0.9.0 -->
 `@logwipe/<log>[/<switch>] <password>`
 
 In PennMUSH this God-only command erases one of the game's log files: `<log>` is one of /check, /cmd, /conn, /err (default), /trace or /wiz, and the policy is /rotate, /trim or /wipe (default).

@@ -1,4 +1,5 @@
 # vsub()
+<!-- since: 0.9.0 -->
 `vsub(<vector1>, <vector2>[, <delimiter>[, <osep>]])`
 
   Returns the difference between two vectors.
@@ -9,5 +10,6 @@
 
 ::: seealso
 - [Vector functions]
+- [SUB()]
 :::
 

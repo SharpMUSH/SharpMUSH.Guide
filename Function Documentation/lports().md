@@ -1,5 +1,6 @@
 # lports()
 # ports()
+<!-- since: 0.9.0 -->
 `lports([<viewer>[, <status>]])`<br>
 `ports(<player name>)`
 
@@ -16,5 +17,6 @@
 - [LWHO()]
 - [PLAYER()]
 - [Connection functions]
+- [LOOKUP_SITE()]
 :::
 

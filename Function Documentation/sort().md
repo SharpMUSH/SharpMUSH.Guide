@@ -1,4 +1,5 @@
 # sort()
+<!-- since: 0.9.0 -->
 `sort(<list>[, <sort type>[, <delimiter>[, <osep>]]])`
 
   This sorts a list of words. If no second argument is given, it will try to detect the type of sort it should do. If all the words are numbers, it will sort them in order of smallest to largest. If all the words are dbrefs, it will sort them in order of smallest to largest. Otherwise, it will perform a lexicographic sort.
@@ -13,5 +14,7 @@
 ::: seealso
 - [SORTBY()]
 - [SORTKEY()]
+- [SORTING]
+- [UNIQUE()]
 :::
 

@@ -1,6 +1,7 @@
 # nand()
 # ncand()
 # cnand()
+<!-- since: 0.9.0 -->
 `nand(<boolean1>[, ... , <booleanN>])`<br>
 `ncand(<boolean1>[, ... , <booleanN>])`<br>
 `cnand(<boolean1>[, ... , <booleanN>])`

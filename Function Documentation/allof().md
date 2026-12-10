@@ -1,4 +1,5 @@
 # allof()
+<!-- since: 0.9.0 -->
 `allof(<expr>[, ... , <exprN>], <osep>)`<br>
 `allof(<expr>)`
 
@@ -31,5 +32,6 @@
 - [boolean values]
 - [STRFIRSTOF()]
 - [FILTER()]
+- [STRALLOF()]
 :::
 

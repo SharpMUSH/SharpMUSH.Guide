@@ -1,4 +1,5 @@
 # rnum()
+<!-- since: 0.9.0 -->
 `rnum(<container>, <object>)`
 
   This function looks for an object called `<object>` located inside `<container>`. If a single matching object is found, its dbref is returned. If several matching objects are found, #-2 is returned, and if nothing matches, or you lack permission, #-1 is returned.
@@ -13,5 +14,7 @@
 - [NUM()]
 - [RLOC()]
 - [ROOM()]
+- [LOC()]
+- [WHERE()]
 :::
 

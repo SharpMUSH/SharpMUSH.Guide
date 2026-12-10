@@ -1,4 +1,5 @@
 # accountchars()
+<!-- since: 0.9.0 -->
 `accountchars(<player>)`
 
   Returns the objids of every character on the same account as `<player>`, lowest dbref first, `<player>` included. A character on no account returns only itself.

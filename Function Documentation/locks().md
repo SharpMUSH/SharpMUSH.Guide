@@ -1,5 +1,6 @@
 # llocks()
 # locks()
+<!-- since: 0.9.0 -->
 `llocks([<object>])`<br>
 `locks(<object>)`
 

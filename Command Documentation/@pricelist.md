@@ -11,5 +11,6 @@ The PRICELIST attribute can be set, but nothing reads it: SharpMUSH has no money
 - [@cost]
 - [give]
 - [LOCKING]
+- [@obuy]
 :::
 

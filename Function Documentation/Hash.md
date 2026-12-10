@@ -3,6 +3,7 @@
 # SHA1
 # Checksum
 # Hash
+<!-- since: 0.9.0 -->
 `digest(list)`<br>
 `digest(<algorithm>, <string>)`
 

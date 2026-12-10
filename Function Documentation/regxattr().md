@@ -2,6 +2,7 @@
 # xattrp()
 # regxattr()
 # regxattrp()
+<!-- since: 0.9.0 -->
 `xattr(<object>[/<attribute pattern>], <start>, <count>[, <osep>])`<br>
 `xattrp(<object>[/<attribute pattern>], <start>, <count>[, <osep>])`<br>
 `regxattr(<object>[/<regexp>], <start>, <count>[, <osep>])`<br>

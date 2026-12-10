@@ -1,6 +1,7 @@
 # starttime()
 # restarttime()
 # restartsecs()
+<!-- since: 0.9.0 -->
 `starttime()`<br>
 `restarttime()`<br>
 `restartsecs()`

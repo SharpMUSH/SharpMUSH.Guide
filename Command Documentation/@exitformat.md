@@ -21,5 +21,7 @@ The same, reading the exits by name:
 - [@conformat]
 - [@nameformat]
 - [@descformat]
+- [@idescformat]
+- [@invformat]
 :::
 

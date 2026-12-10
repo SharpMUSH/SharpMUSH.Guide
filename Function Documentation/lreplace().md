@@ -1,5 +1,6 @@
 # lreplace()
 # replace()
+<!-- since: 0.9.0 -->
 `lreplace(<list>, <position(s)>, <new item>[, <delimiter>[, <osep>]])`
 
   This replaces the item(s) at the given `<position(s)>` in `<list>` with `<new item>`. `<delimiter>` defaults to a space, and `<osep>` defaults to `<delimiter>`. Null items are counted when determining position.
@@ -30,5 +31,7 @@ You say, "Turn south at the junction"
 - [SETDIFF()]
 - [SPLICE()]
 - [STRREPLACE()]
+- [AINDEX()]
+- [creplace()]
 :::
 

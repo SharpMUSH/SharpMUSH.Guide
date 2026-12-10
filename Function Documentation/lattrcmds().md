@@ -1,4 +1,5 @@
 # lattrcmds()
+<!-- since: 0.9.0 -->
 `lattrcmds(<object>[/<pattern>])`
 
   Returns the names of the attributes on `<object>` that hold a $-command. `<pattern>` limits which attributes are looked at, as in lattr(). Only attributes you can read are listed.

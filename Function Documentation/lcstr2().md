@@ -1,5 +1,6 @@
 # lcstr()
 # lcstr2()
+<!-- since: 0.9.0 -->
 `lcstr(<string>)`<br>
 `lcstr2(<string>)`
 

@@ -1,4 +1,5 @@
 # exit()
+<!-- since: 0.9.0 -->
 `exit(<object>)`
 
   Returns the dbref of the first exit in room `<object>`.

@@ -1,4 +1,5 @@
 # splice()
+<!-- since: 0.9.0 -->
 `splice(<list1>, <list2>, <word>[, <delimiter>[, <osep>]])`
 
   This function splices `<list1>` and `<list2>` together. `<list1>` and `<list2>` are space-separated lists of words.
@@ -15,5 +16,7 @@ You say, "foo moof baz"
 
 ::: seealso
 - [MERGE()]
+- [replace()]
+- [TR()]
 :::
 

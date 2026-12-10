@@ -1,4 +1,5 @@
 # lcon()
+<!-- since: 0.9.0 -->
 `lcon(<object>[, <type>])`
 
   Returns a list of the dbrefs of objects which are located in `<object>`, the most recent arrival first.
@@ -22,5 +23,6 @@
 - [CON()]
 - [NEXT()]
 - [LVCON()]
+- [ZLCON()]
 :::
 

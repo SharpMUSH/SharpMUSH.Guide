@@ -1,4 +1,5 @@
 # decompose()
+<!-- since: 0.9.0 -->
 `decompose(<string>)`
 
   decompose() works like escape() with the additional caveat that it inserts parse-able characters to recreate `<string>` exactly after one parsing. It takes care of multiple spaces, '%r's, and '%t's.
@@ -16,7 +17,7 @@ think decompose(a|b%*<|>c)
 a|b%*<|>c
 ```
 
-  A layout (box(), rule(), flex(), item(), figure(), fields(), tree(), node(), gauge(), bullets(), grid(), datatable(), datacolumns() and gradient()) decomposes into the call that builds it, with only the options that differ from the function's defaults. The game's layout_border and layout_theme are left out, so the call takes whatever the game has when it runs. A datacolumns() comes back as the datatable() it draws, and a badge() as its ansi().
+  A layout (box(), rule(), flex(), item(), figure(), ifpicture(), fields(), tree(), node(), gauge(), bullets(), grid(), datatable(), datacolumns() and gradient()) decomposes into the call that builds it, with only the options that differ from the function's defaults. The game's layout_border and layout_theme are left out, so the call takes whatever the game has when it runs. A datacolumns() comes back as the datatable() it draws, and a badge() as its ansi().
 
 ```sharp
 think decompose(box(Hello,Greeting,30,{{"border":"ascii"}}))
@@ -28,5 +29,6 @@ think decompose(box(Hello,Greeting,30,{{"border":"ascii"}}))
 - [@decompile output switches]
 - [ESCAPE()]
 - [SECURE()]
+- [DECOMPOSEWEB()]
 :::
 

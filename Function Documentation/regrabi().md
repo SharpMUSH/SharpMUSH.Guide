@@ -1,6 +1,7 @@
 # grab()
 # regrab()
 # regrabi()
+<!-- since: 0.9.0 -->
 `grab(<list>, <pattern>[, <delimiter>])`<br>
 `regrab(<list>, <regexp>[, <delimiter>[, <osep>]])`<br>
 `regrabi(<list>, <regexp>[, <delimiter>])`

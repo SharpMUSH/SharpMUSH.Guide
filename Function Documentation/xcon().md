@@ -1,5 +1,6 @@
 # xvcon()
 # xcon()
+<!-- since: 0.9.0 -->
 `xcon(<object>, <start>, <count>)`<br>
 `xvcon(<object>, <start>, <count>)`
 

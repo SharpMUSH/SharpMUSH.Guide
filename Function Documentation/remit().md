@@ -1,5 +1,6 @@
 # remit()
 # nsremit()
+<!-- since: 0.9.0 -->
 `remit(<object list>, <message>)`<br>
 `nsremit(<object list>, <message>)`
 

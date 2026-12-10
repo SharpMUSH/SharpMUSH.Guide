@@ -1,4 +1,5 @@
 # @wipe
+<!-- since: 0.9.0 -->
 `@wipe[/regexp] <object>[/<attribute pattern>]`
 
 This command clears attributes from `<object>`, with the exception of attributes changeable only by wizards, and attributes not controlled by the object's owner (i.e. locked attributes owned by someone else). Only God may use @wipe to clear wiz-changeable-only attributes. The SAFE flag protects objects from @wipe.

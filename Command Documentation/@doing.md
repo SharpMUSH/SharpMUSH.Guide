@@ -18,5 +18,6 @@ To change the message shown above player @doings in WHO, use @poll.
 - [@poll]
 - [who]
 - [DOING()]
+- [POLL()]
 :::
 

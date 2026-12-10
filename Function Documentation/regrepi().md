@@ -5,6 +5,7 @@
 # regrepi()
 # wildgrepi()
 # pgrep()
+<!-- since: 0.9.0 -->
 `grep(<object>, <attrs>, <substring>)`<br>
 `wildgrep(<object>, <attrs>, <pattern>)`<br>
 `regrep(<object>, <attrs>, <regexp>)`<br>

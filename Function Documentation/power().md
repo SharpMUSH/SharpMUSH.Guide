@@ -1,4 +1,5 @@
 # power()
+<!-- since: 0.9.0 -->
 `power(<number>, <exponent>)`
 
   Returns `<number>` to the power of `<exponent>`.
@@ -8,5 +9,6 @@
 
 ::: seealso
 - [ROOT()]
+- [EXP()]
 :::
 

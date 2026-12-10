@@ -1,4 +1,5 @@
 # lit()
+<!-- since: 0.9.0 -->
 `lit(<string>)`
 
   This function returns `<string>` literally - without even squishing spaces, and without evaluating *anything*. This can be useful for writing ASCII maps with spaces or whatever.
@@ -17,5 +18,6 @@
 
 ::: seealso
 - [DECOMPOSE()]
+- []]
 :::
 

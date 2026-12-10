@@ -1,6 +1,7 @@
 # cd
 # ch
 # cv
+<!-- since: 0.9.0 -->
 `cd <name> <password>`<br>
 `ch <name> <password>`<br>
 `cv <name> <password>`

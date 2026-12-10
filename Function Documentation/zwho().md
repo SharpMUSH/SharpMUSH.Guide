@@ -1,5 +1,6 @@
 # zwho()
 # zmwho()
+<!-- since: 0.9.0 -->
 `zwho(<object>[, <viewer>])`<br>
 `zmwho(<object>)`
 

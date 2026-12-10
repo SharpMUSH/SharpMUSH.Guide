@@ -1,5 +1,6 @@
 # atan()
 # atan2()
+<!-- since: 0.9.0 -->
 `atan(<tangent>[, <angle type>])`<br>
 `atan2(<number1>, <number2>[, <angle type>])`
 

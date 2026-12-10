@@ -1,4 +1,5 @@
 # PROMPT_NEWLINES
+<!-- since: 0.9.0 -->
 `PROMPT_NEWLINES [1|0]`
 
 This socket-level command is used to indicate whether a newline should be sent after the telnet GOAHEAD code issued by @prompt/prompt() to telnet-capable clients. By default, in order to maximize portability, newlines are sent.
@@ -11,5 +12,7 @@ Some clients, like TinyFugue, are smart enough to interpret GOAHEAD and treat pr
 - [PEMIT()]
 - [TERMINFO()]
 - [@SOCKSET]
+- [@nsprompt]
+- [NSPROMPT()]
 :::
 

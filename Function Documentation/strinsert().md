@@ -1,4 +1,5 @@
 # strinsert()
+<!-- since: 0.9.0 -->
 `strinsert(<string>, <position>, <insert>)`
 
   This function returns `<string>`, with `<insert>` added before the `<position>` character in `<string>`. Note that the first character in `<string>` is numbered 0, not 1.
@@ -18,5 +19,7 @@ My name
 - [STRDELETE()]
 - [INSERT()]
 - [STRREPLACE()]
+- [DELETE()]
+- [LINSERT()]
 :::
 

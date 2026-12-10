@@ -1,4 +1,5 @@
 # zone()
+<!-- since: 0.9.0 -->
 `zone(<object>[, <new zone>])`
 
   Returns `<object>`'s zone, or #-1 if it has no zone. You must be able to examine the object; if you can't, zone() returns #-1.
@@ -12,5 +13,6 @@
 - [ZWHO()]
 - [zemit()]
 - [ZONES]
+- [LZONE()]
 :::
 

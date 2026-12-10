@@ -1,4 +1,5 @@
 # @dump
+<!-- since: 0.9.0 -->
 `@dump`<br>
 `@dump[/paranoid|/debug|/nofork] [<check interval>]`
 
@@ -15,5 +16,6 @@ setting, rather than PennMUSH's dump_interval.
 ::: seealso
 - [@backup]
 - [@shutdown]
+- [UPTIME()]
 :::
 

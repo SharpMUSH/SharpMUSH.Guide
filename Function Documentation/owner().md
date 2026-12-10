@@ -1,4 +1,5 @@
 # owner()
+<!-- since: 0.9.0 -->
 `owner(<object>[/<attribute>][, <new owner>[, preserve]])`
 
   Given just an object, it returns the owner of the object. Given an object/attribute pair, it returns the owner of that attribute, or #-1 if the attribute is missing or you cannot read it.
@@ -10,6 +11,8 @@
 - [LOCKOWNER()]
 - [@chown]
 - [@atrchown]
+- [@attrchown]
+- [ATTRIB-OWNERSHIP]
 :::
 
 

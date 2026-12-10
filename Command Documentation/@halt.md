@@ -37,5 +37,7 @@ A cancelled entry that was waiting on a delay keeps its place in the queue count
 - [semaphores]
 - [@drain]
 - [@notify]
+- [@restart]
+- [HALTED]
 :::
 

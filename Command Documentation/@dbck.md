@@ -1,4 +1,5 @@
 # @dbck
+<!-- since: 0.9.0 -->
 `@dbck`
 
 Wizard-only. Reads every entry in every table of the newest backup of the world, and reports how
@@ -12,5 +13,7 @@ a copy with `@backup` first.
 ::: seealso
 - [@backup]
 - [event db]
+- [@purge]
+- [UPTIME()]
 :::
 

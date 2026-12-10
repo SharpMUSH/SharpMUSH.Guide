@@ -1,4 +1,5 @@
 # @boot
+<!-- since: 0.9.0 -->
 `@boot[/silent] <player>`<br>
 `@boot/port[/silent] <descriptor number>`<br>
 `@boot/me`
@@ -17,5 +18,6 @@ Anyone may @boot their own connections. Only holders of `players.moderate` and t
 ::: seealso
 - [QUIT]
 - [LOGOUT]
+- [Port]
 :::
 

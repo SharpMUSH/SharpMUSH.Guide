@@ -1,5 +1,6 @@
 # whisper
 # w
+<!-- since: 0.9.0 -->
 `whisper <player>=<message>`<br>
 `whisper/silent <player>=<message>`<br>
 `whisper/noisy <player>=<message>`<br>

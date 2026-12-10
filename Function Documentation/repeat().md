@@ -1,4 +1,5 @@
 # repeat()
+<!-- since: 0.9.0 -->
 `repeat(<string>, <number>)`
 
   This function simply repeats `<string>`, `<number>` times. No spaces are inserted between each repetition.

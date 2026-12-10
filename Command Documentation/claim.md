@@ -1,4 +1,5 @@
 # claim
+<!-- since: 0.9.0 -->
 `claim <character> <password>`
 
 Links a character you already have to the account you are logged in to: one made by staff with [@pcreate], or brought over from a PennMUSH database. The character's own password proves it is yours; for a character on another account of yours, that account's password moves it over. The last word is the password, so a name with spaces needs no quotes. Then [play] connects to it. Only works in account mode, which [login] and [register] put you in.

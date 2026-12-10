@@ -1,4 +1,5 @@
 # trigger()
+<!-- since: 0.9.0 -->
 `trigger(<object>/<attribute>[, <arg0>[, ... <argN>]])`
 
   Does what `@trigger/quiet <object>/<attribute>=<arg0>,...` does, and returns nothing.

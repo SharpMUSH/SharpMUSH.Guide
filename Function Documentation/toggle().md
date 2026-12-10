@@ -15,5 +15,6 @@ toggle() comes from RhostMUSH.
 ::: seealso
 - [@toggle]
 - [set()]
+- [toggles]
 :::
 

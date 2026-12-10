@@ -42,6 +42,7 @@ When using `@switch/inline`, an @break in an `<action>` will stop the calling ac
 - [@if]
 - [@break]
 - [STEXT()]
+- [%$0]
 :::
 
 ## Pattern matching examples

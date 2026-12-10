@@ -1,6 +1,7 @@
 # graball()
 # regraball()
 # regraballi()
+<!-- since: 0.9.0 -->
 `graball(<list>, <pattern>[, <delim>[, <osep>]])`<br>
 `regraball(<list>, <regexp>[, <delim>[, <osep>]])`<br>
 `regraballi(<list>, <regexp>[, <delim>[, <osep>]])`

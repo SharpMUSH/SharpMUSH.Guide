@@ -1,5 +1,6 @@
 # emit()
 # nsemit()
+<!-- since: 0.9.0 -->
 `emit(<message>)`<br>
 `nsemit(<message>)`
 

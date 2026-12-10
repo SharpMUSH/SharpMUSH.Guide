@@ -30,5 +30,6 @@ A syntax error keeps the editor open and leaves the stored attribute unchanged; 
 - [@input]
 - [@edit]
 - [attribute flags]
+- [syntaxdiagnostics()]
 :::
 

@@ -1,5 +1,6 @@
 # listq()
 # unsetq()
+<!-- since: 0.9.0 -->
 `listq([<pattern>])`<br>
 `unsetq([<pattern1> [<pattern2> [...]]])`
 
@@ -31,5 +32,6 @@ LOC
 - [LOCALIZE()]
 - [REGISTERS()]
 - [WILDCARDS]
+- [setqm()]
 :::
 

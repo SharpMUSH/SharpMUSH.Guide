@@ -71,5 +71,6 @@ roll() returns an error starting with #-1 when the formula cannot be read (namin
 - [die()]
 - [rand()]
 - [valid()]
+- [@roll]
 :::
 

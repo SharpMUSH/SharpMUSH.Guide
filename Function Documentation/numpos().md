@@ -23,5 +23,8 @@ Output: three t's; three overlapping aa's; six characters that are s or t.
 - [pos()]
 - [matchall()]
 - [creplace()]
+- [ANDCHR()]
+- [RANDPOS()]
+- [totpos()]
 :::
 

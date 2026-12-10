@@ -1,4 +1,5 @@
 # zfun()
+<!-- since: 0.9.0 -->
 `zfun(<attribute>[, <arg0>[, <arg1>[, ... , <arg29>]]])`<br>
 `zfun(<zone>/<attribute>[, <arg0>[, <arg1>[, ... , <arg29>]]])`
 
@@ -17,5 +18,8 @@
 - [ZWHO()]
 - [ZFUN2()]
 - [zones]
+- [NSZEMIT()]
+- [pfun()]
+- [ZMWHO()]
 :::
 

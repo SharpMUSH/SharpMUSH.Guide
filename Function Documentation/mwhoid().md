@@ -1,5 +1,6 @@
 # mwho()
 # mwhoid()
+<!-- since: 0.9.0 -->
 `mwho()`<br>
 `mwhoid()`
 

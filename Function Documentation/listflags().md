@@ -14,5 +14,6 @@ ABODE(A)
 ::: seealso
 - [lflags()]
 - [@flag]
+- [listtoggles()]
 :::
 

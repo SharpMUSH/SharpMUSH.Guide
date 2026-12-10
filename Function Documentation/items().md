@@ -1,4 +1,5 @@
 # items()
+<!-- since: 0.9.0 -->
 `items(<list>, <delim>)`
 
   items() counts the number of items in a list using an arbitrary `<delim>`. Null items are counted, so:

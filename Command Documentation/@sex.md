@@ -24,5 +24,6 @@ You can use this command to set yourself or any of your objects to be male, fema
 - [POSS()]
 - [APOSS()]
 - [OBJ()]
+- [SEX]
 :::
 

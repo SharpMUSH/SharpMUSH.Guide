@@ -22,5 +22,7 @@ Output: where `t` is, and every `s` or `t` in order.
 - [pos()]
 - [numpos()]
 - [creplace()]
+- [RANDPOS()]
+- [totmember()]
 :::
 

@@ -1,4 +1,5 @@
 # leave
+<!-- since: 0.9.0 -->
 `leave`
 
 The command leave allows you to exit an object you have enter'ed into. When you leave an object, its @leave/@oleave/@oxleave messages are triggered, and its @aleave actions are triggered.
@@ -17,5 +18,7 @@ The NO_LEAVE flag may be enabled on some MUSHes. Objects set with this flag cann
 - [@ealias]
 - [LOCKING]
 - [interiors]
+- [@aleave]
+- [NO_LEAVE]
 :::
 

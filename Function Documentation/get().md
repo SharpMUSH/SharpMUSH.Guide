@@ -1,5 +1,6 @@
 # get()
 # xget()
+<!-- since: 0.9.0 -->
 `get(<object>/<attribute>)`<br>
 `xget(<object>, <attribute>)`
 
@@ -16,7 +17,7 @@ This is [a test].
 
     Example:
 ```sharp
-think get(account(me, ref)/XP)
+think get(account(me)/XP)
 10
 ```
 

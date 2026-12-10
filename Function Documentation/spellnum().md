@@ -1,4 +1,5 @@
 # spellnum()
+<!-- since: 0.9.0 -->
 `spellnum(<number>)`
 
   Given a number, return its written-out representation in words.

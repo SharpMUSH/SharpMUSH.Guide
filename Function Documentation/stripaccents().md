@@ -1,4 +1,5 @@
 # stripaccents()
+<!-- since: 0.9.0 -->
 `stripaccents(<string>[, <smart>])`
 
   Returns the string with accented characters converted to non-accented. As with the accent() function, this assumes the ISO 8859-1 character set.
@@ -12,5 +13,7 @@
 - [ACCNAME()]
 - [STRIPANSI()]
 - [RENDER()]
+- [CHARSET]
+- [STANDIN()]
 :::
 

@@ -1,5 +1,6 @@
 # ATTRIB_SET
 # @_
+<!-- since: 0.9.0 -->
 `&<attr> <object>[=<value>]`<br>
 `@_<attr> <object>[=<value>]`<br>
 `ATTRIB_SET/<attr> <object>=<value>`

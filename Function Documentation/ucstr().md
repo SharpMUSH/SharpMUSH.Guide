@@ -1,5 +1,6 @@
 # ucstr()
 # ucstr2()
+<!-- since: 0.9.0 -->
 `ucstr(<string>)`<br>
 `ucstr2(<string>)`
 

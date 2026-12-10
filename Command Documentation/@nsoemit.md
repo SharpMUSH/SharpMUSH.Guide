@@ -5,6 +5,7 @@
 # @nszemit
 # @nsoemit
 # @nsprompt
+<!-- since: 0.9.0 -->
 `@nsemit[/room][/silent|/noisy][/noeval][/spoof] [<message>]`<br>
 `@nslemit[/silent|/noisy][/noeval][/spoof] <message>`<br>
 `@nspemit[/list][/port][/silent|/noisy][/noeval] <object>=<message>`<br>

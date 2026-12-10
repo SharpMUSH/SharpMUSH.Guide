@@ -15,5 +15,6 @@ Note that @startups are NEVER inherited from parent objects.
 - [@function]
 - [@command]
 - [@hook]
+- [@unrecycle]
 :::
 

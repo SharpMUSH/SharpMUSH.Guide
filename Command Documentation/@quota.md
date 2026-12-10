@@ -23,5 +23,8 @@ A Wizard can use `@quota/set` to set a player's total quota to an integer amount
 ::: seealso
 - [QUOTAS]
 - [@power]
+- [HASQUOTA()]
+- [QUOTA()]
+- [RQUOTA]
 :::
 

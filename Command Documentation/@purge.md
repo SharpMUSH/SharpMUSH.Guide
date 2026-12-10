@@ -1,4 +1,5 @@
 # @purge
+<!-- since: 0.9.0 -->
 `@purge`<br>
 `@purge[/confirm] #<number>`<br>
 `@purge[/confirm] /all|/time <days>|/type <type>|/owner <player>`
@@ -19,5 +20,6 @@ Example:
 - [@recover]
 - [@destroy]
 - [@dbck]
+- [UPTIME()]
 :::
 

@@ -1,4 +1,5 @@
 # benchmark()
+<!-- since: 0.9.0 -->
 `benchmark(<expression>, <number>[, <sendto>])`
 
   Evaluates `<expression>` `<number>` times, and returns the average, minimum, and maximum time one evaluation took, in microseconds. `<number>` must be at least 1.

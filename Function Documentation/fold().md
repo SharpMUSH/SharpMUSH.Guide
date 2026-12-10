@@ -42,5 +42,8 @@ You say, "36"
 
 ::: seealso
 - [anonymous attributes]
+- [CHAIN()]
+- [JITER()]
+- [STEP()]
 :::
 

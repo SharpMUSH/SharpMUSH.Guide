@@ -15,6 +15,8 @@ When the value column would be narrower than ten cells, each label goes on a lin
 - [BOX()]
 - [FLEX()]
 - [LAYOUT FUNCTIONS]
+- [DATATABLE()]
+- [SCHEMARENDER()]
 :::
 
 ## Options

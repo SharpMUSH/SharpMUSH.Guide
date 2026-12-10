@@ -1,4 +1,5 @@
 # @map
+<!-- since: 0.9.0 -->
 `@map[/<switches>] <object>[/<attribute>]=<list>`
 
 Runs an attribute once for each element of `<list>`, as [@dolist] does, but passing the element as `%0` rather than substituting it into the command text. The attribute is named as `<object>/<attribute>`.

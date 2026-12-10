@@ -1,5 +1,6 @@
 # encrypt()
 # decrypt()
+<!-- since: 0.9.0 -->
 `encrypt(<string>, <password>[, <encode>])`<br>
 `decrypt(<string>, <password>[, <encoded>])`
 

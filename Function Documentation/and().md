@@ -1,5 +1,6 @@
 # and()
 # cand()
+<!-- since: 0.9.0 -->
 `and(<boolean1>[, <boolean2>, ... , <booleanN>])`<br>
 `cand(<boolean1>[, <boolean2>, ... , <booleanN>])`
 
@@ -17,5 +18,6 @@
 - [XOR()]
 - [NOT()]
 - [LMATH()]
+- [ANDBOOL()]
 :::
 

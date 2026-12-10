@@ -1,4 +1,5 @@
 # @suggest
+<!-- since: 0.9.0 -->
 `@suggest[/list]`<br>
 `@suggest/add <category>=<word>`<br>
 `@suggest/delete <category>=<word>`

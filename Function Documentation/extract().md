@@ -1,4 +1,5 @@
 # extract()
+<!-- since: 0.9.0 -->
 `extract(<list>[, <first>[, <length>[, <delimiter>[, <osep>]]]])`
 
   This function returns `<length>` elements of `<list>`, counting from the `<first>`th element. If `<length>` is not specified, the default is 1, so extract(`<list>`,3) acts like elements(`<list>`,3). If `<first>` is not specified, the default is the 1, so extract(`<list>`) acts like first(`<list>`).
@@ -26,5 +27,8 @@ b-c
 - [INDEX()]
 - [ELEMENTS()]
 - [GRAB()]
+- [BUTLAST()]
+- [DELEXTRACT()]
+- [REGRABI()]
 :::
 

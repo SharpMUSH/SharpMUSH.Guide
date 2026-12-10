@@ -1,4 +1,5 @@
 # lnum()
+<!-- since: 0.9.0 -->
 `lnum([<number>])`<br>
 `lnum(<start number>, <end number>[, <output separator>[, <step>]])`
 

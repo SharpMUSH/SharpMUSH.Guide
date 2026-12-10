@@ -44,5 +44,7 @@ Example:
 - [@function]
 - [restrict]
 - [attribute flags]
+- [BYPASS()]
+- [STRFUNC()]
 :::
 

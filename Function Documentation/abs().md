@@ -1,4 +1,5 @@
 # abs()
+<!-- since: 0.9.0 -->
 `abs(<number>)`
 
   Returns the absolute value of a number.

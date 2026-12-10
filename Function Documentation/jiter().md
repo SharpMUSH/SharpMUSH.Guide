@@ -1,4 +1,5 @@
 # jiter()
+<!-- since: 0.9.0 -->
 `jiter(<attribute list>, <input>[, <osep>])`
 
   jiter() (juxtapositioned iteration) evaluates each attribute in the space-separated `<attribute list>` with the SAME `<input>` passed as %0, and returns the results side by side, joined by `<osep>` (default: one space).

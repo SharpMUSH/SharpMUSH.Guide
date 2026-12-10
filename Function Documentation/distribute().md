@@ -1,4 +1,5 @@
 # distribute()
+<!-- since: 0.9.0 -->
 `distribute(<points>, <bins>[, <osep>])`
 
   Shares `<points>` out at random among `<bins>` bins, each point going to any bin with the same chance, and returns how many points each bin got. `<points>` may be 0 to 1,000,000 and `<bins>` 1 to 2,000. `<osep>` separates the counts and defaults to a space.

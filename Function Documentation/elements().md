@@ -1,4 +1,5 @@
 # elements()
+<!-- since: 0.9.0 -->
 `elements(<list of words>, <list of numbers>[, <delim>[, <osep>]])`
 
   This function returns the words in `<list of words>` that are in the positions specified by `<list of numbers>`. The `<list of words>` are assumed to be space-separated, unless a `<delim>` is given. If `<osep>` is given, the matching words are separated by `<osep>`, otherwise by `<delim>`.
@@ -22,5 +23,7 @@ You say, "Ack Moo"
 - [EXTRACT()]
 - [INDEX()]
 - [GRAB()]
+- [ELEMENTPOS()]
+- [REGRABI()]
 :::
 

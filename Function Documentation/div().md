@@ -1,6 +1,7 @@
 # div()
 # floordiv()
 # fdiv()
+<!-- since: 0.9.0 -->
 `div(<number1>, <number2>[, ... , <numberN>])`<br>
 `fdiv(<number1>, <number2>[, ... , <numberN>])`<br>
 `floordiv(<number1>, <number2>[, ... , <numberN>])`
@@ -26,5 +27,6 @@
 ::: seealso
 - [MOD()]
 - [LMATH()]
+- [ladd()]
 :::
 

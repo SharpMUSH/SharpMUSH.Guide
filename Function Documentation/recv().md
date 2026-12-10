@@ -1,4 +1,5 @@
 # recv()
+<!-- since: 0.9.0 -->
 `recv(<player|descriptor>)`
 
   Returns the number of characters received by a player during this connection as indicated by SESSION.
@@ -8,5 +9,6 @@
 
 ::: seealso
 - [Connection functions]
+- [@adisconnect]
 :::
 

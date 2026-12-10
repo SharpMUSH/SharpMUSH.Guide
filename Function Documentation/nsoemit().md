@@ -1,5 +1,6 @@
 # oemit()
 # nsoemit()
+<!-- since: 0.9.0 -->
 `oemit([<room>/]<object> [... <object>], <message>)`<br>
 `nsoemit([<room>/]<object> [... <object>], <message>)`
 

@@ -1,5 +1,6 @@
 # inventory
 # i
+<!-- since: 0.9.0 -->
 `inventory`
 
 Lists what you are carrying. Can be abbreviated by just 'i', or 'inv'. If you are not set OPAQUE, others will also be able to see what is in your inventory by looking at you.

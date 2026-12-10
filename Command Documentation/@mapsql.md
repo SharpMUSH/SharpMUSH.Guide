@@ -73,5 +73,6 @@ A prepared statement:
 - [SQL()]
 - [SQLESCAPE()]
 - [MAPSQL()]
+- [@query]
 :::
 

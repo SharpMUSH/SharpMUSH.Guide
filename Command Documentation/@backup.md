@@ -24,5 +24,7 @@ Older copies are deleted as new ones arrive, keeping 2 unless the server is set 
 - [@dump]
 - [@dbck]
 - [@shutdown]
+- [@storage]
+- [object snapshots]
 :::
 

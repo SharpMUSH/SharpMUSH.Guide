@@ -1,5 +1,6 @@
 # convsecs()
 # convutcsecs()
+<!-- since: 0.9.0 -->
 `convsecs(<seconds>[, <timezone>[, <places>]])`<br>
 `convutcsecs(<seconds>)`
 

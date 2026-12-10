@@ -1,5 +1,6 @@
 # OUTPUTPREFIX
 # OUTPUTSUFFIX
+<!-- since: 0.9.0 -->
 `OUTPUTPREFIX <string>`<br>
 `OUTPUTSUFFIX <string>`
 

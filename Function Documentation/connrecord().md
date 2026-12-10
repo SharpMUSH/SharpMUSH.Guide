@@ -1,4 +1,5 @@
 # connrecord()
+<!-- since: 0.9.0 -->
 `CONNRECORD(<id>[, <osep>])`
 
   This Wizard-only function returns information about a connection if enhanced logging is enabled.
@@ -14,5 +15,6 @@
 
 ::: seealso
 - [connlog()]
+- [ADDRLOG()]
 :::
 

@@ -15,6 +15,8 @@ Rows under headings. The headings and each row's cells are split by `|`, or by t
 - [GRID()]
 - [FIELDS()]
 - [LAYOUT FUNCTIONS]
+- [GAUGE()]
+- [SCHEMARENDER()]
 :::
 
 ## Narrow screens

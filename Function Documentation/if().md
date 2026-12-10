@@ -1,5 +1,6 @@
 # if()
 # ifelse()
+<!-- since: 0.9.0 -->
 `if(<condition>, <true expression>[, <false expression>])`<br>
 `ifelse(<condition>, <true expression>[, <false expression>])`
 

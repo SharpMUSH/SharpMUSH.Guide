@@ -1,4 +1,5 @@
 # HUH_COMMAND
+<!-- since: 0.9.0 -->
 This internal command is run whenever someone attempts to run a command which doesn't match any built-in or softcoded commands. The huh_command command cannot be run directly, but it can be @hook'd to perform custom actions when an invalid command is entered.
 
 ### Examples
@@ -28,5 +29,6 @@ Announcement: Room Zero shouts, "Dunce wins his first typo trophy!"
 - [evaluation order]
 - [WARN_ON_MISSING]
 - [UNIMPLEMENTED_COMMAND]
+- [ERROR()]
 :::
 

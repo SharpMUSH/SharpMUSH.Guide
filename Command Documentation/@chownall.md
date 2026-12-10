@@ -1,4 +1,5 @@
 # @chownall
+<!-- since: 0.9.0 -->
 `@chownall[/preserve][/<types>] <player>[=<new owner>]`
 
 This command @chowns all objects currently owned by `<player>` to the player `<new owner>`, or to the person running the command if no `<new owner>` is given. All the objects will have privileged flags and powers cleared, and be set halt, unless the `/preserve` switch is given.

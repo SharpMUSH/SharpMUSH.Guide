@@ -1,4 +1,5 @@
 # @log
+<!-- since: 0.9.0 -->
 `@log[/<switch>] <message>`<br>
 `@log/recall/<switch> [<number>]`
 

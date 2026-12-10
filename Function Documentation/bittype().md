@@ -1,4 +1,5 @@
 # bittype()
+<!-- since: 0.9.0 -->
 `bittype([<object>])`
 
   Returns how high the roles of `<object>`'s owner rank, as a step on the 0 to 7 scale RhostMUSH and TinyMUX code compares. With no argument, `<object>` is you. Each step is a role, and the owner reaches it by holding a role whose priority is at least that role's:

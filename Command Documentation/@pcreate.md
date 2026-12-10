@@ -1,4 +1,5 @@
 # @pcreate
+<!-- since: 0.9.0 -->
 `@pcreate <name>=<password>[, <dbref>]`
 
 This wizard-only command creates a player with the given name and password. If specified, `<dbref>` is the dbref of a garbage object to be used for the new player.
@@ -8,5 +9,8 @@ This wizard-only command creates a player with the given name and password. If s
 
 ::: seealso
 - [PCREATE()]
+- [@account]
+- [@create]
+- [Players]
 :::
 

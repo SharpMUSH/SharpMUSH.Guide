@@ -1,4 +1,5 @@
 # @remit
+<!-- since: 0.9.0 -->
 `@remit[/switches] <object>=<message>`
 
 Sends the message to all contents of `<object>`, which can be a room, thing, or player. The message is also sent to the `<object>` itself. (The TinyMUSH equivalent is `@pemit/contents`).
@@ -18,5 +19,6 @@ The `/noeval` switch causes `<message>` to not be evaluated.
 - [SPOOFING]
 - [NOSPOOF]
 - [CONTROL]
+- [NSREMIT()]
 :::
 

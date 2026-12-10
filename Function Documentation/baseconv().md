@@ -1,4 +1,5 @@
 # baseconv()
+<!-- since: 0.9.0 -->
 `baseconv(<number>, <from base>, <to base>)`
 
   Converts `<number>`, which is in base `<from base>` into base `<to base>`. The bases can be between 2 (binary) and 64, inclusive.

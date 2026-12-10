@@ -9,5 +9,6 @@
 ::: seealso
 - [json_mod()]
 - [json_query()]
+- [JSON FUNCTIONS]
 :::
 

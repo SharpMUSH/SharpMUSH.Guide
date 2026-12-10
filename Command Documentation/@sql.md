@@ -42,5 +42,7 @@ Prepared statements:
 - [SQLESCAPE()]
 - [MAPSQL()]
 - [@mapsql]
+- [@query]
+- [@secret]
 :::
 

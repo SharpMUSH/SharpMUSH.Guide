@@ -1,4 +1,5 @@
 # connect
+<!-- since: 0.9.0 -->
 `connect <player> [<password>]`<br>
 `connect "<player with spaces>" [<password>]`<br>
 `connect guest`
@@ -15,5 +16,7 @@ See [cd], [ch] and [cv] to connect dark, hidden or visible.
 - [login]
 - [register]
 - [who]
+- [play]
+- [version]
 :::
 

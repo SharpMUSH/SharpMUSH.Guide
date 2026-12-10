@@ -1,4 +1,5 @@
 # filterq()
+<!-- since: 0.9.0 -->
 `filterq(<register>, [<object>/]<attribute>, <list>[, <delimiter>[, <osep>[, <arg1>[, ... , <argN>]]]])`
 
   filterq() is filter() with reject-capture: it returns the elements of `<list>` for which `<attribute>` evaluates to exactly 1, osep-joined, and ALSO sets the q-register `<register>` to the elements that were filtered OUT (osep-joined; an empty string when nothing was rejected).
@@ -17,5 +18,7 @@ Kept: 12 7 / Dropped: apples pears
 - [FILTER()]
 - [E()]
 - [setq()]
+- [FILTERBOOL()]
+- [SOME()]
 :::
 

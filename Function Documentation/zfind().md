@@ -1,4 +1,5 @@
 # zfind()
+<!-- since: 0.9.0 -->
 `zfind(<zone>[, <osep>])`
 
   Returns the dbrefs of every object @chzone'd to `<zone>` that you may examine, separated by `<osep>` (a space by default).
@@ -13,5 +14,6 @@
 - [ZONE()]
 - [@chzone]
 - [lsearch()]
+- [ZCHILDREN()]
 :::
 

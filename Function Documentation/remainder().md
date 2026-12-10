@@ -2,6 +2,7 @@
 # modulo()
 # modulus()
 # remainder()
+<!-- since: 0.9.0 -->
 `modulo(<number>, <number>[, ..., <numberN>])`<br>
 `remainder(<number>, <number>[, ..., <numberN>])`
 

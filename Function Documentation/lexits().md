@@ -1,4 +1,5 @@
 # lexits()
+<!-- since: 0.9.0 -->
 `lexits(<room>)`
 
   Returns a list of the dbrefs of exits in a room.

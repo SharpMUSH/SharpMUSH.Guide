@@ -2,6 +2,7 @@
 # nspemit()
 # prompt()
 # nsprompt()
+<!-- since: 0.9.0 -->
 `pemit(<object list|port numbers>, <message>)`<br>
 `nspemit(<object list|port numbers>, <message>)`<br>
 `prompt(<object list>, <message>)`<br>

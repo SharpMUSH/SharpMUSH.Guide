@@ -1,5 +1,6 @@
 # eval()
 # get_eval()
+<!-- since: 0.9.0 -->
 `eval(<object>, <attribute>)`<br>
 `eval(<string>)`<br>
 `get_eval(<object>/<attribute>)`

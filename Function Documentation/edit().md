@@ -1,4 +1,5 @@
 # edit()
+<!-- since: 0.9.0 -->
 `edit(<string>, <search>, <replace>[, ... , <searchN>, <replaceN>])`
 
   For each given `<search>` and `<replace>` pair, edit() replaces all occurrences of `<search>` in `<string>` with the corresponding `<replace>`.
@@ -22,5 +23,7 @@ You say, "I think this is an exam."
 ::: seealso
 - [@edit]
 - [REGEDIT()]
+- [LEDIT()]
+- [REGEDITALLI()]
 :::
 

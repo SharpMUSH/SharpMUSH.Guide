@@ -1,5 +1,6 @@
 # @@()
 # null()
+<!-- since: 0.9.0 -->
 `@@(<expression>)`<br>
 `null(<expression>[, ... , <expression>])`
 

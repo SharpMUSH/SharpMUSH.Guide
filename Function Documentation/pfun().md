@@ -37,6 +37,7 @@ This function is particularly useful when you want to inherit an attribute tree 
 - [PARENT()]
 - [ZFUN()]
 - [parent]
+- [Parents]
 :::
 
 ## Branch inheritance examples

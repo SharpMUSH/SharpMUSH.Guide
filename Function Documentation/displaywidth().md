@@ -1,4 +1,5 @@
 # displaywidth()
+<!-- since: 0.9.0 -->
 `displaywidth(<string>)`
 
   Returns the terminal columns occupied by the text, ignoring its markup. A wide CJK character occupies two columns. Combining marks add no columns; joined emoji are measured as whole clusters by MarkupString. Empty text returns 0. Control characters such as tabs and newlines occupy no columns. This is the same as `strlen(<string>,0)`; plain [STRLEN()] also counts each control character as one.
@@ -11,6 +12,7 @@
 - [STRLEN()]
 - [GRAPHEMECOUNT()]
 - [GRAPHEMES()]
+- [PRINTF()]
 :::
 
 

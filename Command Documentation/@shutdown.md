@@ -1,4 +1,5 @@
 # @shutdown
+<!-- since: 0.9.0 -->
 `@shutdown[/panic][/reboot][/paranoid]`
 
 @shutdown tells everyone connected that the game is shutting down and logs it, but does not stop the game: the server's process is stopped by whatever runs it, such as Docker or the host. The world is saved as it changes, so there is nothing to save first. It needs the `server.operate` permission.

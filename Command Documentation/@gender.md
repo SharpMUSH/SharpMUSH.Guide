@@ -1,4 +1,5 @@
 # @gender
+<!-- since: 0.9.0 -->
 `@gender <object>[=<gender>]`
 
 Sets the gender of `<object>` in the attribute the `gender_attr` option names, which is the attribute pronoun substitution reads. That is SEX unless the game has changed it, so on most games `@gender` and `@sex` do the same thing. With no `=`, the attribute is cleared.
@@ -21,5 +22,6 @@ Output: "Yourname/SEX - Cleared." on a game that keeps gender in SEX.
 - [@config attribs]
 - [GENDER]
 - [SUBJ()]
+- [SEX]
 :::
 

@@ -1,6 +1,7 @@
 # go
 # goto
 # move
+<!-- since: 0.9.0 -->
 `go[to] <direction>`<br>
 `go[to] home`<br>
 `move <direction>`<br>

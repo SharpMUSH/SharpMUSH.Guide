@@ -1,5 +1,6 @@
 # xvplayers()
 # xplayers()
+<!-- since: 0.9.0 -->
 `xplayers(<object>, <start>, <count>)`<br>
 `xvplayers(<object>, <start>, <count>)`
 

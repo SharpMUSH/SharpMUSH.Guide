@@ -1,5 +1,6 @@
 # filter()
 # filterbool()
+<!-- since: 0.9.0 -->
 `filter([<obj>/]<attr>, <list>[, <delimiter>[, <osep>[, ..., <argN>]]])`<br>
 `filterbool([<obj>]/<attr>, <list>[, <delimiter>[, <osep>[, ..., <argN>]]])`
 

@@ -35,5 +35,7 @@ You say, "1 1 1 1 0 "
 ::: seealso
 - [MAP()]
 - [anonymous attributes]
+- [RENDERPLAYERS()]
+- [while()]
 :::
 

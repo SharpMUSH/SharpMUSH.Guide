@@ -1,5 +1,6 @@
 # nor()
 # ncor()
+<!-- since: 0.9.0 -->
 `nor(<boolean1>[, ... , <booleanN>])`<br>
 `ncor(<boolean1>[, ... , <booleanN>])`
 

@@ -1,4 +1,5 @@
 # dec()
+<!-- since: 0.9.0 -->
 `dec(<integer>)`<br>
 `dec(<string-ending-in-integer>)`
 
