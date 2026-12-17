@@ -21,6 +21,8 @@ You say, "bar baz foo gleep moof"
     > say setunion(1.1 1.0, 1.000, %b, f)<br>
     You say, "1.0 1.1"
 
+  The sort type `keep` does not sort: each element stays where it first appears.
+
 
 ::: seealso
 - [SETDIFF()]
