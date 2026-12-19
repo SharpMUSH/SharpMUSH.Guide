@@ -2,12 +2,15 @@
 
 `@package/list`<br>
 `@package/info <package-id>`<br>
+`@package/slots [<package-id>]`<br>
+`@package/slot <package-id>/<slot>`<br>
 `@package/scan <objects>`<br>
 `@package <objects>=<package-id>[,<version>[,<description>[,<title>]]]`
 
 @package shows the installed packages and who made them, and turns live objects into a softcode package manifest (`package.yaml`). It needs the `packages.admin` permission.
 
 - [@package list]: the installed packages, with their authors and licenses
+- [@package slots]: the slots packages declare, and the packages that fill them
 - [@package export]: scanning objects and exporting them as a manifest
 
 ## Listing installed packages
@@ -25,24 +28,27 @@ A package that names no author or license shows `-` in the list and `not named` 
 > @package/info scene
 ```
 
-## Exporting objects as a package
+## Slots
 
-`@package/scan <objects>`<br>
-`@package <objects>=<package-id>[,<version>[,<description>[,<title>]]]`
+`@package/slots [<package-id>]`<br>
+`@package/slot <package-id>/<slot>`
 
-`<objects>` is a space-separated list of dbrefs or names. The manifest is the same format the web authoring panel produces at `/admin/packages/author`.
+A slot is where one package runs other packages' code. A package declares one under `slots:` and fills one under `contributes:`. A softcode slot takes attributes; a plugin's slots and the server's `engine.*` slots take classes.
 
-`@package/scan` is read-only: it lists each object, the manifest ref it would be given, and any dbrefs the objects reference *outside* the selection.
+`@package/slots` lists every slot, its kind and its fillers in the order they run; with `<package-id>`, only that package's. `@package/slot` shows one slot, each filler with the fillers it needs in brackets. See `help @package slot order`.
 
-`@package <objects>=<package-id>` exports the selection and pemits the resulting manifest back to you. Dbrefs that point at another selected object are converted to symbolic `{{ref}}` tokens automatically. `<version>` defaults to `1.0.0`, `<description>` defaults to an auto-generated note, and `<title>`, the name the package is listed under, defaults to the first object's name.
+An attribute slot's list is kept in the attribute it names, as `<objid>/<attribute>` words. Every install, update, rollback and uninstall rewrites it, keeping its order. The package runs it with `chain()`, `map()` or `iter()`.
 
-This single-step export only succeeds when the selection is **self-contained**: every dbref in the objects' attributes points at another selected object. If any attribute references an object outside the selection, that dbref must be classified as a well-known object or a configure parameter, which is done in the web authoring panel; `@package` will tell you which dbrefs are unresolved and point you there.
+### Examples
 
-`@package` obeys the same visibility rules as `@decompile`: an object must pass your examine permission, and only the attributes you can see (VEILED attributes excluded) are scanned or written into the manifest.
+```sharp
+> @package/slot board/card
+```
 
-::: seealso
-- [@decompile]
-- [@plugin]
-- [Messages]
-:::
+Output:
+
+```
+=| board/card |=========================================
+Kind:    pipeline
+Kept in: #12:1765200000/SLOT`CARD
 
