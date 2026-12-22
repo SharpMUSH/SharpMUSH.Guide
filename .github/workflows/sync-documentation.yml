@@ -16,7 +16,7 @@ on:
 env:
   # SharpMUSH's help-export branch: the general help as the game serves it, plugin help
   # and the plugin listings on the index topics included, with a manifest of every article.
-  # SharpMUSH's help-export workflow publishes it from main.
+  # SharpMUSH's help-export workflow publishes it from main. The softcode skill comes with it.
   UPSTREAM_DOCS: temp-sharpmush
 
 jobs:
@@ -60,6 +60,10 @@ jobs:
               missing=1
             fi
           done
+          if [ ! -f "$UPSTREAM_DOCS/skills/writing-sharpmush-softcode/SKILL.md" ]; then
+            echo "::error::The softcode skill is missing from $UPSTREAM_DOCS/skills"
+            missing=1
+          fi
           if [ "$missing" -ne 0 ]; then
             echo "Files actually present:"
             ls -la "$UPSTREAM_DOCS/help"
@@ -77,6 +81,11 @@ jobs:
 
       - name: Update documentation folders
         run: ./.github/scripts/update_documentation_folders.sh temp-processed
+
+      - name: Update the softcode skill
+        run: |
+          rm -rf skills/writing-sharpmush-softcode
+          cp -R "$UPSTREAM_DOCS/skills/writing-sharpmush-softcode" skills/
 
       - name: Clean up temporary files
         if: always()
