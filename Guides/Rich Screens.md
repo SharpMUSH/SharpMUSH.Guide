@@ -15,7 +15,7 @@ An older game may not have these. `help areas()` on the game says whether it has
 | One number against its maximum | `gauge()` | `chart()` |
 | One headline number | `stat()` | `chart()` |
 | Several numbers to compare | `chart(bar, ...)` | a column of `repeat(#, ...)` |
-| A trend over time | `chart(line, ...)`, or `spark` in a field or cell | |
+| A trend over time | `chart(line, ...)`, or `spark` beside a number | |
 | What leads to what | `graph()` | arrows typed by hand |
 | Text to paste somewhere else | `copy()` | text inside a box |
 | What a word means | `tip()` | a legend elsewhere on the screen |
@@ -82,7 +82,7 @@ Con ##################### 13
 
 - Give `"max"` when the scale has a top. Without it the longest bar fills the row whatever its value.
 - Use `|` as the delimiter when a label can hold a space, and the marked delimiter `%*<|>` with `unmark()` round each label when a player wrote it.
-- Write the number that matters beside a `spark`, and give the spark a field, a cell or a line of its own. In the middle of a sentence, a client without UTF-8 gets a row of `#` with no shape.
+- Write the number that matters beside a `spark`: the shape alone has no scale.
 
 ## Maps and pictures
 
