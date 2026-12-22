@@ -15,8 +15,12 @@ coding agents can query it directly.
 `skills/writing-sharpmush-softcode` is a skill for writing SharpMUSH softcode:
 $-commands, functions, attribute trees, event handlers and HTTP endpoints, plus
 the places where habit from other MUSH servers quietly produces code that runs
-and does nothing. It lives here so that a correction to the guidance and a
-correction to the docs it cites go through one review.
+and does nothing. A short `SKILL.md` holds what every piece of softcode needs, and
+`references/` holds one file for each kind of work, read when it is needed.
+
+The daily sync copies it from `.claude/skills/writing-sharpmush-softcode` in
+SharpMUSH, where tests check that every function, command and help topic it names
+exists. Edit it there, not here.
 
 Install it into Claude Code:
 
