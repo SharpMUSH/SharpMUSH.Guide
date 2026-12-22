@@ -29,6 +29,15 @@ See `help layout functions` on the game for every function and option, and `help
 | Things side by side | `flex(<options>, item(...), ...)` |
 | A bar for HP, progress, a vote | `gauge(<value>, <max>, <label>)` |
 | A coloured status tag | `badge(<text>, ok)` |
+| A panel with a title, a tint and a footer | `card(<body>, <title>, <footer>)` |
+| Several parts of a screen, each in a named place | `areas(<options>, <template>, <name>, <block>, ...)` |
+| Several questions for a player to answer | `formtrigger(<options>, <obj>/<attr>, <button>, <field>, ...)` |
+| A time each reader sees in their own zone | `when(<time>, <zone>, <style>)` |
+| Several amounts to compare | `chart(bar, <values>, <labels>)` |
+| Pictures with captions | `gallery(<options>, <picture and caption>, ...)` |
+| A flowchart | `graph(<options>, <graph>)` |
+
+Two guides go further: [Rich Screens](Rich%20Screens.md) covers `areas()`, times, charts, maps and pictures, and [Forms](Forms.md) covers questions for a player. The [character sheet](../Examples/Character%20Sheet%20Example.md), [sign-up form](../Examples/Sign-up%20Form%20Example.md) and [event board](../Examples/Event%20Board%20Example.md) are complete examples.
 
 Layouts nest. A `fields()`, `datatable()`, `flex()` or `tree()` on a line of its own inside a `box()` keeps its layout inside the box, and a `rule()` on a line of its own becomes a divider meeting the box's sides.
 
