@@ -62,10 +62,10 @@ The chart:
 
 ```sharp
 &CMD`TURNOUT Event Desk=$+events/turnout:@pemit %#=u(FUN`SCREEN`TURNOUT,u(FUN`LIST`EVENTS))
-&FUN`SCREEN`TURNOUT Event Desk=box(chart(bar,iter(%0,default(me/DATA`%i0`GOING,0),%b,|),iter(%0,get(me/DATA`%i0`TITLE),%b,|),|),Who is going)
+&FUN`SCREEN`TURNOUT Event Desk=box(chart(bar,iter(%0,default(me/DATA`%i0`GOING,0),%b,%*<|>),iter(%0,unmark(get(me/DATA`%i0`TITLE)),%b,%*<|>),%*<|>),Who is going)
 ```
 
-The titles have spaces in them, so both lists are split on `|`.
+The titles have spaces in them and may have a `|`, so both lists are split on the marked delimiter `%*<|>`, and `unmark()` goes round each title.
 
 ## Invoking the commands:
 `+events`, `+event 1` and `+events/turnout`

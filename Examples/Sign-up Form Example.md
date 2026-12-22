@@ -19,13 +19,14 @@ drop Watch Desk
 &FUN`FIELD`RULES Watch Desk=field(check,I have read the rules,{{"required":true}})
 &FUN`CHECK`NAME Watch Desk=if(filterbool(FUN`IS`TAKEN,lattr(me/DATA`*),%b,%b,%0),That name is already on the roll.)
 &FUN`IS`TAKEN Watch Desk=not(comp(get(me/%0`NAME),%1,I))
-&DO`JOIN Watch Desk=think setq(id,inc(get(me/DATA`NEXT)));&DATA`NEXT me=%q<id>;@include me/INC`STORE`APPLICATION=%0,%1,%2,%3;@pemit %#=notice(WATCH,Application %q<id> is in: %0 for the %1 shift.,ok)
+&DO`JOIN Watch Desk=@break u(FUN`CHECK`NAME,%0)=@pemit %#=notice(WATCH,u(FUN`CHECK`NAME,%0),error);think setq(id,inc(get(me/DATA`NEXT)));&DATA`NEXT me=%q<id>;@include me/INC`STORE`APPLICATION=%0,%1,%2,%3;@pemit %#=notice(WATCH,Application %q<id> is in: %0 for the %1 shift.,ok)
 &INC`STORE`APPLICATION Watch Desk=&DATA`%q<id>`FROM me=%:;&DATA`%q<id>`NAME me=%0;&DATA`%q<id>`SHIFT me=%1;&DATA`%q<id>`YEARS me=%2;&DATA`%q<id>`WHY me=%3;&DATA`%q<id>`WHEN me=secs()
 ```
 
 - `formtrigger()` runs ``DO`JOIN`` on the desk when the form is sent, with the answers as `%0` to `%4`.
 - `"values"` is what each choice sends: the player picks `Dusk` and the code gets `dusk`.
 - ``FUN`CHECK`NAME`` returns the reason a name is refused, or nothing to accept it.
+- ``DO`JOIN`` is queued after that check, so its `@break` checks again just before storing. Two forms sent at the same moment cannot sign the same name up twice.
 - ``INC`STORE`APPLICATION`` stores the answers as they are. They are never passed to `u()` or `s()`, so a name of `[name(me)]` stays those characters.
 
 The list for staff, behind a permission of its own:
@@ -38,6 +39,8 @@ The list for staff, behind a permission of its own:
 &FUN`SCREEN`LIST Watch Desk=box(if(%0,u(FUN`DISPLAY`TABLE,%0),No applications are waiting.),Harbour Watch applications)
 &FUN`DISPLAY`TABLE Watch Desk=ldatatable({{"delim":"%*<|>","nowrap":"1%*<|>3%*<|>4","grow":"%*<|>1","filter":true,"sort":"1"}},>#%*<|>Name%*<|>Shift%*<|>Sent,iter(%0,u(FUN`DISPLAY`ROW,%i0),%b,%*<^>),%*<^>)
 &FUN`DISPLAY`ROW Watch Desk=%0%*<|>[unmark(get(me/DATA`%0`NAME))]%*<|>[get(me/DATA`%0`SHIFT)]%*<|>[when(get(me/DATA`%0`WHEN),,relative)]
+&CMD`READ Watch Desk=$+watch/read *:@assert permission(%#,watch.manage)=@pemit %#=notice(WATCH,Only the Watch's officers can read the applications.,error);@assert cand(isint(%0),hasattr(me,DATA`%0`NAME))=@pemit %#=notice(WATCH,There is no application %0.,warn);@pemit %#=u(FUN`SCREEN`READ,%0)
+&FUN`SCREEN`READ Watch Desk=box(fields(,Name,get(me/DATA`%0`NAME),Shift,get(me/DATA`%0`SHIFT),Years at sea,get(me/DATA`%0`YEARS),Sent,when(get(me/DATA`%0`WHEN)))%r[rule(Why the Watch?)]%r[get(me/DATA`%0`WHY)],Application %0)
 ```
 
 `@role/allow <role>=watch.manage` gives the permission to a role you have, and `@role/assign *<player>=<role>` gives a player the role.
@@ -95,13 +98,23 @@ A name already on the roll is refused when the form is sent, and nothing is stor
 That name is already on the roll.
 ```
 
-`+watch/list`, as a Wizard:
+`+watch/list` and `+watch/read 1`, as a Wizard:
 
 ```text
+> +watch/list
 +=======================< Harbour Watch applications >=======================+
 | #  Name                                                        Shift  Sent |
 | -------------------------------------------------------------------------- |
 | 1  Wren                                                        dusk   now  |
++============================================================================+
+> +watch/read 1
++==============================< Application 1 >=============================+
+| Name:         Wren                                                         |
+| Shift:        dusk                                                         |
+| Years at sea: 4                                                            |
+| Sent:         Tue 22 Dec 2026 19:49 UTC                                    |
++=============================< Why the Watch? >=============================+
+| The lamps on the pier need better care.                                    |
 +============================================================================+
 ```
 

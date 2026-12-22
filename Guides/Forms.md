@@ -23,7 +23,7 @@ In both, `%0` to `%9` are the answers in the order of the fields, and `%#` is th
 | `text` | A name or a title | The line as typed |
 | `long` | Several lines | The text as typed, with its line breaks |
 | `number` | An amount | A whole number |
-| `choice` | One of a known list, split by `|` | The choice, or its entry in `"values"` |
+| `choice` | One of a known list, split by `\|` | The choice, or its entry in `"values"` |
 | `check` | A yes or no | `1` when ticked, `0` when not |
 
 - Prefer `choice` and `number` to `text`: they cannot be answered wrongly by mistake.
@@ -41,7 +41,11 @@ In both, `%0` to `%9` are the answers in the order of the fields, and `%#` is th
 &FUN`CHECK`NAME Watch Desk=if(filterbool(FUN`IS`TAKEN,lattr(me/DATA`*),%b,%b,%0),That name is already on the roll.)
 ```
 
-The check runs when the form is sent, so it also catches a second click on the button.
+The check runs when the form is sent, and `formtrigger()` queues its attribute after that, so two forms sent at the same moment can both pass. Where the answer must be unique, check again just before storing it:
+
+```sharp
+&DO`JOIN Watch Desk=@break u(FUN`CHECK`NAME,%0)=@pemit %#=notice(WATCH,u(FUN`CHECK`NAME,%0),error);<store the answers>
+```
 
 ## Answers are data
 

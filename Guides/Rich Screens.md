@@ -81,7 +81,7 @@ Con ##################### 13
 ```
 
 - Give `"max"` when the scale has a top. Without it the longest bar fills the row whatever its value.
-- Use `|` as the delimiter when a label can hold a space.
+- Use `|` as the delimiter when a label can hold a space, and the marked delimiter `%*<|>` with `unmark()` round each label when a player wrote it.
 - Write the number that matters beside a `spark`, and give the spark a field, a cell or a line of its own. In the middle of a sentence, a client without UTF-8 gets a row of `#` with no shape.
 
 ## Maps and pictures
