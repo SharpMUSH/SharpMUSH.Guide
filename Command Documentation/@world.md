@@ -1,6 +1,6 @@
 # @world
 
-`@world[/<switch>] <map>[/<x>,<y>[,<z>][/<side or way>]][=<value>]`
+`@world[/<switch>] <map>[/<reality>][/<x>,<y>[,<z>][/<side or way>]][=<value>]`
 
 A world map keeps its places itself, so a large grid needs no room for each one. Any object can be one. Its places are painted with a terrain type, may have walls and one-way or locked sides, and may have a name and data of their own. The World map in the portal draws them, a window at a time.
 
@@ -8,9 +8,15 @@ A world map keeps its places itself, so a large grid needs no room for each one.
 
 - [@world create]: make an object a world map
 - [@world paint]: paint places with a terrain type, or erase them
+- [@world paint rows]: paint many places of different types in one step
+- [world tiles]: draw the places as pictures in the portal
+- [world realities]: places and settings of one reality alone
 - [@world wall]: walls, one-way sides and locks
+- [world sight]: which places can be seen from a place, and [@world sight] to make a window or a curtain
+- [world explored]: show each character only the places they have seen
 - [@world lock]: who passes a locked side
 - [@world link]: the named ways between a graph map's places
+- [@world move]: move a graph map's places, with their ways
 - [@world terrain]: locks on moving into a terrain type
 - [@world place]: give a place a name
 - [@world data]: JSON a place keeps, and how it is drawn
@@ -18,6 +24,8 @@ A world map keeps its places itself, so a large grid needs no room for each one.
 - [@world sweep]: the rooms lent to places, and taking them back
 
 The [world functions] read the same places.
+
+From plugins: [world explored], [world realities], [world sight], [world tiles]
 
 ## Making a world map
 
@@ -61,26 +69,62 @@ What a type looks like comes from the map's legend, as for any map: `` MAP`LEGEN
 
 Output: Painted 100 places as forest.
 
+## Painting rows of places
+
+`@world/paint/rows <map>/<x>,<y>[,<z>]=<types>|<rows>`
+
+Paints many places with different terrain types in one step.
+
+`<types>` lists the terrain types. Give each one a letter: `g:grass w:water`.
+
+`<rows>` lists the places. The first row starts at `<x>,<y>` and goes east. Each `/` starts the next row, one place further south. In a row:
+
+- `g` paints one place with the type of the letter `g`
+- `3g` paints three places
+- `.` skips a place and `4.` skips four
+- `-` erases a place and `4-` erases four
+
+One command can paint 262144 places. [worldrows()] returns the terrain of a map in this form.
+
+This example paints four rows, starting at 0,4:
+
+```sharp
+> @world/paint/rows Wilds/0,4=g:grass w:water|3g2w/4gw/2.2g-
+> think worldrow(Wilds, 0, 3, 0, 5)
+```
+
+Output:
+```
+Painted 13 places.
+grass|grass|grass|grass|water
+```
+
 ## Walls and ways
 
-`@world/wall <map>/<x>,<y>[,<z>]/<side>=<state>[,<reason>]`
+`@world/wall <map>/<x>,<y>[,<z>][:<x2>,<y2>]/<side>=<state>[,<reason>]`
 
 Sets one side of a place, by its letters or the word, from the sides its space has (see [@world create]). The place on the other side shares it. The state is `open`, `wall`, `oneway` (a mover may leave this way but not come back) or `lock` (see [@world lock]). The reason is what a refused mover is told, and what the World map shows. A locked side keeps its key; any other state drops it.
 
 ```sharp
 > @world/wall Wilds/4,4/n=wall,A fallen oak blocks the path.
 > @world/wall Steppe/0,0/sw=wall,A thorn hedge.
+> @world/wall Wilds/0,9:9,9/n=wall,A cliff.
 ```
 
 Output:
 ```
 The north side of 4,4,0 is now a wall.
 The southwest side of 0,0,0 is now a wall.
+The north sides of 10 places are now walls.
 ```
+
+With `:<x2>,<y2>`, sets that side of every place in the box between the two corners, at most 4096 places. `@world/lock` and [@world sight] can also be given a box.
+
+In the portal, pick Edit map and use the icons over the map to draw walls.
 
 ## Locks
 
-`@world/lock <map>/<x>,<y>[,<z>]/<side>=[<key>]`
+`@world/lock <map>/<x>,<y>[,<z>][:<x2>,<y2>]/<side>=[<key>]`
 
 Locks one side of a place with a lock key, as `@lock` locks an exit: a mover who passes the key goes through, with the map as the locked object. The reason set with `@world/wall ...=lock,<reason>` stays. With no key, the side is open again and its reason goes. A side set to `lock` with `@world/wall` and given no key lets nobody through.
 
@@ -115,6 +159,33 @@ Output:
 ```
 Old Road leads from 0,0,0 to 4,2,0, and Back Road from 4,2,0 back.
 The way Back Road out of 4,2,0 is now a wall.
+```
+
+## Moving places on a graph map
+
+`@world/move <map>/<x>,<y>[,<z>][ <x>,<y>[,<z>] ...]=<x2>,<y2>[,<z2>]`
+
+Moves a place of a graph map to where nothing is yet. Its terrain, name and data go with it, and so do the ways out of it, the ways that lead to it and the room standing on it. It moves in every reality at once.
+
+With several places, spaces between them, the first goes to `<x2>,<y2>` and the others move by the same step, so they keep their distances. One command moves at most 4096 places. When one of them cannot move, none does.
+
+Erasing the terrain of a place leaves its name, data and ways, so nothing can move there until they are gone too: clear them with [@world place], [@world data] and [@world link].
+
+Two things stay as they are: softcode that names a place by its numbers, and which places characters have seen (see [world explored]; [@world reveal] marks the new places).
+
+This example goes on from the one in [@world link], which joins 0,0 to 4,2:
+
+```sharp
+> @world/move Downs/4,2=6,3
+> think worldway(Downs, 0, 0, 0, old road, to)
+> @world/move Downs/0,0 6,3=0,5
+```
+
+Output:
+```
+Moved 4,2,0 to 6,3,0.
+6,3,0
+Moved 2 places, 0,0,0 to 0,5,0 and the others with it.
 ```
 
 ## Terrain locks
@@ -156,7 +227,7 @@ Output: Named 4,4,0 Old Oak.
 
 Keeps a JSON object on a place, taken as typed, at most as long as an attribute value may be. `/merge` merges it into what is there: a key set to `null` is removed, an object is merged into the object under its key. `/clear` removes it all.
 
-Two keys are read by the World map. `render` changes how the place is drawn: `icon`, `tone`, `label`, `badge`, `image`, and `hidden` set to `true`, which draws it as bare terrain for whoever may not examine the map: no name, data, room or walls of its own. `info` is the panel it shows: an object of labels and values, or a list of `{"label": ..., "value": ...}`. Only these two keys show to whoever may not examine the map.
+Two keys are read by the World map. `render` changes how the place is drawn: `icon`, `tone`, `label`, `badge`, `image`, `tile` and `tile_size` (a picture of a tile set, see [world tile items]), `ground` (the ground under a road, a bridge or a picture, see [world tile bridges]), and `hidden` set to `true`, which draws it as bare terrain for whoever may not examine the map: no name, data, room or walls of its own. `info` is the panel it shows: an object of labels and values, or a list of `{"label": ..., "value": ...}`. Only these two keys show to whoever may not examine the map.
 
 ```sharp
 > @world/data Wilds/4,4={"render":{"icon":"T"},"info":{"Danger":"Low"}}
