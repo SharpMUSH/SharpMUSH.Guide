@@ -30,7 +30,7 @@ A setting staff may change (a duration, a column count, a default view) is a `` 
 - **Stored form is the usable form**: durations in seconds, booleans `1`/`0`, objects as objids, lists joined by their `DELIMITER`. Write the value and `DEFAULT` that way in the manifest. Give each setting a `LABEL` and `DESCRIPTION`, and the system a `` DATA`CONFIG`LABEL ``.
 - **No settings object, no staff-only `+mything/set`, no `@config` option** for a package's own knob.
 - **Records staff curate are a `table`**: named entries with the same fields (the statuses on offer, each with means, tag, lasts, logoff). The entries stay where the code reads them, on the `STORE` object under `PATH` (`` <PATH>`<ENTRY> `` holds the `ENTRY` field, other fields are leaves beneath); each field is declared under `` DATA`CONFIG`<table>`FIELD`<field> `` with the same leaves as a setting. `+config <system>/<table>/<entry>/<field>=<value>` changes one field, `+config/add` and `/remove` change entries, and `ACONFIG` hears `%<action>` `add`/`remove` to tidy up. The store needs the system object's owner and `NO_COMMAND`. No `+mything/options` command for them.
-- Details: `+help config writing` on a game with the package.
+- Details: `+help config/writing` on a game with the package.
 
 ## Flags and ownership
 
