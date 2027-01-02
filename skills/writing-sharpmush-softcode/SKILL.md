@@ -30,7 +30,8 @@ This page holds what every piece of softcode needs. Before you write one of thes
 ## Language rules
 
 - **Brackets only where a call follows something.** A call that starts an attribute body, a function argument or a command argument evaluates bare: `` if(%0,u(FUN`A)) ``, `think setq(total,0)`. A call after text, a substitution or another call needs them: `Total: [add(%0,%1)]`, `` %q<label>[u(FUN`A)] ``, `ibreak()[add(%0,1)]`.
-- **Literal `[ ] ( )` are `%[` `%]` `%(` `%)`.** A bare `(` in an argument ends the call early. A literal `;` in a command list is `%;`, and a literal `,` in an argument is `%,`.
+- **Literal `[ ] ( )` are `%[` `%]` `%(` `%)`.** A bare `(` in an argument ends the call early. A literal `;` in a command list is `%;`.
+- **Text with a comma goes in `{ }`**: `notice(JOBS,{Give its number, as in +job 12.},warn)`, not `%,` or `\,`. The braces don't print. A call inside them needs brackets, one at the start too: `{[name(%#)], hello}`. `%,` is for an argument already inside another braced one: [language.md](references/language.md).
 - **No `t()` in a condition.** `if()`, `cand()`, `not()`, `@assert` and the rest already test for truth: `if(match(yes no,%0),…)`. False is empty, `0` and anything starting `#-` (with `tiny_booleans` on, anything that does not start with a nonzero integer).
 - **`cand()`/`cor()`, not `and()`/`or()`.** They stop at the argument that settles it.
 - **`&` stores, `@set` evaluates.** `&ATTR obj=<code>` typed at a client keeps the code as written; `@set obj=ATTR:<v>` evaluates it first, and `@set obj/ATTR=<flag>` sets a flag on the attribute. Run from inside an attribute, `&` evaluates too: brace what must survive.
@@ -62,7 +63,9 @@ Substitutions: `%0`–`%9` args · `%#` enactor dbref · `%:` enactor objid · `
 | Players in a location | `lvplayers()` — connected, non-dark. `lplayers()` includes disconnected |
 | Contents, things, exits | `lcon()`, `lthings()`, `lexits()`; `lv*` forms drop dark objects |
 | Where someone is | `loc()` — honours `UNFINDABLE` |
-| Places on a world map | `worldcell()` for one, `worldrow()` for a row, `worlddraw()` with fields for a square: one read each, so never `iter()` over `worldcell()`. `json` among the fields gives JSON |
+| A map of the rooms around someone, or of a position | `mapdraw(%#)`: the map where the player is, as they see it, at their `width()` and `height()`. `mapdraw(%#,<map>/<x> <y>)` draws a position. Rooms already have their type's tone, their name on hover and a link where the player may go. An attribute can draw each room (`%0` room, `%1` character) and each exit. It goes into `card()`, `areas()` and `flex()` as it is. `mapinfo()`, with the same first five arguments, gives the map, `rooms`, `types` and more, or `json` |
+| A picture of a World map | `image(mapimage(%#), The land around you)`: the land around the player, drawn with the map's tile set. `mapimage()` returns an address, so give it to `image()` or `figure()`. `mapimage(%#, <map>/<x> <y>, 640, 400)` draws a position at a size in pixels. An attribute as the sixth argument can change what each place is drawn as. Call it each time; do not store the address. |
+| Places on a world map | `worldcell()` for one, `worldrow()` for a row, `worlddraw()` with fields for a square: one read each, so never `iter()` over `worldcell()`. `json` among the fields gives JSON. `worldrows()` returns the terrain of a rectangle in the form that `@world/paint/rows` takes, or with `height`, `tile`, `ground` or `decor` last, that detail in the form that `@world/paint/<detail>/rows` takes. Use the two to copy or restore land in one command instead of one `@world/paint` per place. On a graph map, `@world/move` moves places with their names and ways |
 | Objects matching a condition | `lsearch(all, <class>, <restriction>, …)` — attribute-lock `elock` is free, eval classes evaluate per object |
 
 **Privilege is part of the signature.** `lvplayers()`/`lcon()` need presence or control; `lwho(<viewer>)` needs See_All; `loc()` needs examine rights or `@whereis`. These return **empty rather than erroring**, so the code works when staff test it and shows players nothing.

@@ -19,6 +19,7 @@ Each value is passed by position and by the name shown (see [named arguments]). 
 - [page]
 - [speak()]
 - [@chatformat]
+- [@hearformat]
 - [@SPEECHMOD]
 - [@message]
 :::

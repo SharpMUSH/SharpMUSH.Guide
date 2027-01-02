@@ -6,6 +6,8 @@
 
   You must be able to examine the lock, which means either that you must control `<object>`, it must be @set VISUAL, or the `<locktype>` lock must be @lset VISUAL.
 
+  If the lock has a `role^` or `perm^` key, you must also be allowed to see the roles of `<victim>` (see [roles seeing]). If you may not, elock() returns `#-1 PERMISSION DENIED`.
+
   Examples:
 ```sharp
 @lock/drop Dancing Slippers=#0

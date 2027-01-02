@@ -30,6 +30,7 @@ Test
 - [:]
 - [@emit]
 - [@chatformat]
+- [@hearformat]
 - [@pageformat]
 - [\]
 - [say]

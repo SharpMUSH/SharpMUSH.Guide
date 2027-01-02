@@ -9,6 +9,7 @@ Every role is in a role category, which must exist before a role goes in it (see
 - [@role viewing]: listing roles, and seeing who holds what
 - [@role editing]: creating, deleting and changing a role
 - [@role permissions]: allowing, denying and clearing a role's permissions
+- [@role patterns]: setting many custom permissions at once
 - [@role assigning]: giving roles to objects and accounts
 - [@role categories]: listing and making role categories
 - [@role category changes]: describing, renaming and deleting a category
@@ -22,7 +23,7 @@ Every role is in a role category, which must exist before a role goes in it (see
 
 `@role` and `@role/list` list every role, highest priority first, with its category. `@role <role>` shows one role: its category, priority, colour, and what it allows and denies. In a client that shows links, a role's name in the list shows that role. `@permission` lists the permissions a role can allow.
 
-`@role/player` shows your own roles and where each comes from, the overrides on you and on your account, and the permissions you hold and lack. `@role/player <object>` shows another object's, and needs the `players.view` or `roles.admin` permission, or that you may examine the object. `examine` also shows an object's roles and overrides.
+`@role/player` shows your own roles and where each comes from, the overrides on you and on your account, and the permissions you hold and lack. `@role/player <object>` shows those of an object you control, or of anyone if you are staff: see [roles seeing]. `examine` also shows an object's roles and overrides to those who may see them.
 
 Anyone may list roles and look at one.
 
@@ -55,7 +56,45 @@ The system roles (`everyone`, `guest`, `player`, `approved`, `builder`, `royalty
 `@role/deny <role>=<permission> [<permission> ...]`<br>
 `@role/clear <role>=<permission> [<permission> ...]`
 
-`@role/allow`, `@role/deny` and `@role/clear` set each listed permission on the role to Allow, Deny or neither.
+`@role/allow`, `@role/deny` and `@role/clear` set each listed permission on the role to Allow, Deny or neither. A custom permission may also be given as a pattern: see [@role patterns].
+
+## Setting permissions by pattern
+
+`@role/allow <role>=<start>.*`<br>
+`@role/deny <role>=<start>.*`<br>
+`@role/clear <role>=<start>.*`
+
+A pattern stands for every custom permission whose name starts the same way, those defined later included. `group.*` covers `group.ravens.invite`; `group.ravens.*` covers only the permissions that start with `group.ravens.`.
+
+- A permission the role sets by name comes before a pattern, and a longer pattern before a shorter one. So a role can allow `group.*` and deny `group.ravens.*`.
+- A pattern covers only custom permissions. One that would reach a built-in permission, such as `wiki.*` or `game.*`, is refused.
+- Only a holder of `game.wizard` may allow a pattern, or clear a Deny that keeps a permission out of one.
+- Patterns are for roles. An override names one permission.
+
+`@permission group.*` shows how many permissions a pattern covers, and which roles set it.
+
+### Examples
+
+```sharp
+> @role/allow storyteller=scene.*
+> @role/deny storyteller=scene.close
+> @role/clear storyteller=scene.*
+```
+
+## Limiting a role's input and output
+
+`@role/limit <role>=<limit> <value|none|clear>`
+
+Limits how much each player the role is assigned to may send into the game, or have it produce. `<limit>` is `input_limit`, `input_rate`, `output_limit` or `output_rate`; [@throttle limits] says what each counts. `none` is no limit, and `clear` leaves the limit to the player's other roles and the game's options. When several of a player's roles set the same limit, the lowest applies.
+
+`everyone`, `player` and `god` take no limits, since they are never assigned: set the game's own in [@config limits]. The `guest` role takes them.
+
+```sharp
+> @role/limit newcomer=input_rate 60
+Role Newcomer: input_rate is 60 lines a minute.
+```
+
+Output: every newcomer may send 60 lines a minute. `@role newcomer` shows it.
 
 ## Assigning roles
 
@@ -112,7 +151,7 @@ Every change, here and with [@permission], needs the `roles.admin` permission, a
 
 - You can create, edit, delete, assign or unassign only roles whose priority is below your own highest role.
 - You can change the roles and overrides of an object or account only when its highest role is below yours. You cannot change your own, except that a holder of `game.wizard` may give itself or its own account any role below its highest role, take one away, and set or clear power permissions (`game.see_all` and the like) on itself, as a PennMUSH wizard may `@power` itself. A wizard's own highest role and the roles above it, such as `god`, stay out of its reach.
-- You can only allow permissions you hold yourself. A holder of `game.wizard` may also allow any `game.` permission, as a PennMUSH wizard may give any power, and any custom permission.
+- You can only allow permissions you hold yourself. A holder of `game.wizard` may also allow any `game.` permission, as a PennMUSH wizard may give any power, any custom permission, and a pattern of them (see [@role patterns]).
 
 As in PennMUSH, an object may give a role it holds to a thing it owns, or take it away, without `roles.admin`.
 

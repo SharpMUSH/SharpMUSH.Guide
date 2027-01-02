@@ -79,14 +79,14 @@ Output: orange to violet through a soft dusty rose. Without the `space` option, 
 
 ## Theme colour examples
 
-A stop that is a [TONE()] name, such as `primary`, `info` or `muted`, is the game's [LAYOUT THEMES] colour for it, or a standard colour when the game has no theme, so the blend runs between colours the theme was made to read well with. Changing the theme changes every gradient written this way. Theme and fixed colours mix: `primary|#ffffff`. A hue name such as `red` is the theme's red.
+A stop that is a [TONE()] name, such as `primary`, `info` or `muted`, is each reader's own colour for it: from their portal theme on the portal, and from their [@THEME] on telnet. A telnet reader without a theme gets the game's [LAYOUT THEMES] colour, or a standard colour when the game has no theme. Theme and fixed colours mix: `primary|#ffffff`. A hue name such as `red` is the theme's red.
 
 ```sharp
 > think gradient(Welcome to the Gate,primary|info)
 Welcome to the Gate
 ```
 
-Output: the theme's primary colour at the W to its info colour at the e.
+Output: the reader's primary colour at the W to their info colour at the e.
 
 ```sharp
 > think gradient(box(All quiet.,Status,20),success|info,{{"flow":"diagonal"}})
@@ -121,11 +121,11 @@ Output: cyan at the top-left corner to magenta at the bottom-right, the border a
 Output: each line in one colour, blue at the top to pink at the bottom.
 
 ```sharp
-> think gradient(datatable(,Name|Race,Mannaz|Human,Raya|Elf),#ffd040|#40c0ff,{{"flow":"across"}})
-Name    Race
--------------
-Mannaz  Human
-Raya    Elf
+> think gradient(datatable({{"width":30}},Name|Race,Mannaz|Human,Raya|Elf),#ffd040|#40c0ff,{{"flow":"across"}})
+Name             Race
+------------------------------
+Mannaz           Human
+Raya             Elf
 ```
 
 Output: gold at the left edge to blue at the right, the same on every line, so each column keeps its colour.
